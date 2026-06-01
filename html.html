@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Mastery Guide - CodeVerse Academy</title>
+    <meta name="description" content="Master HTML5 semantic documents structure. Learn history, main structural tags, real-world usage, and checklist learning checkmarks.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2306B6D4'><path d='M24 12l-5.657 5.657-1.414-1.414L21.172 12l-4.243-4.243 1.414-1.414L24 12zM2.828 12l4.243 4.243-1.414 1.414L0 12l5.657-5.657 1.414 1.414L2.828 12zm9.637 7H10.12l3.75-14h2.365l-3.75 14z'/></svg>">
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Sticky Glass Navbar -->
+    <nav class="navbar-custom">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand-custom" id="nav-logo">
+                <i class="fas fa-cubes"></i> Code<span>Verse</span>
+            </a>
+            
+            <ul class="nav-menu-custom">
+                <li><a href="index.html" class="nav-link-custom">Home</a></li>
+                <!-- <li><a href="classes.html" class="nav-link-custom">Classes</a></li>
+                <li><a href="tutorials.html" class="nav-link-custom">Tutorials</a></li> -->
+                <li><a href="index.html#technologies-section" class="nav-link-custom">Technologies</a></li>
+                <li><a href="roadmap.html" class="nav-link-custom">Roadmap</a></li>
+                <li><a href="projects.html" class="nav-link-custom">Projects</a></li>
+                <li><a href="resources.html" class="nav-link-custom">Resources</a></li>
+                <li><a href="about.html" class="nav-link-custom">About</a></li>
+                <li><a href="contact.html" class="nav-link-custom">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Search Bar -->
+                <div class="nav-search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="global-search-input" placeholder="Search lessons...">
+                </div>
+
+                <!-- Learning Progress -->
+                <div class="nav-progress-indicator" title="Your overall Academy learning completion percentage">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span id="nav-progress-text">0%</span>
+                </div>
+
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle dark/light theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger-custom" aria-label="Toggle mobile navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header Hero -->
+    <header class="tech-details-hero d-flex align-items-center">
+        <div class="container text-center text-lg-start" data-aos="fade-up">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center justify-content-lg-start" style="background:transparent; padding:0;">
+                            <li class="breadcrumb-item"><a href="index.html" class="text-secondary text-decoration-none hover-white">Home</a></li>
+                            <li class="breadcrumb-item active text-white" aria-current="page">HTML5 Mastery</li>
+                        </ol>
+                    </nav>
+                    <h1 class="display-3 fw-bold text-white mb-3">Master HTML5</h1>
+                    <p class="lead text-secondary mb-0">Learn how to build semantic structure, organize sections, embed modern media, and manage web form validation checklists.</p>
+                </div>
+                <div class="col-lg-4 d-flex justify-content-center mt-5 mt-lg-0">
+                    <div class="tech-details-logo" style="color: #E34F26;"><i class="fab fa-html5"></i></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content layout -->
+    <main class="tech-details-container container">
+        <div class="row g-5">
+            <!-- Left pane: Core Article -->
+            <div class="col-lg-8" data-aos="fade-up">
+                <!-- Section 1: Intro -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">What is HTML?</h2>
+                    <p>HTML stands for **HyperText Markup Language**. It is the standard markup language used to structure pages and documents on the World Wide Web. Instead of a programming language executing logic branches, HTML uses tags to mark up elements, instructing web browsers how to display visual structures such as headers, lists, links, forms, and images.</p>
+                    
+                    <h3 class="h5 text-white mt-4">History of HTML</h3>
+                    <p>HTML was originally created by physicist Tim Berners-Lee at the CERN laboratory in 1989 as a way for researchers to share documents. HTML 1.0 was formally published in 1993. Over three decades, the technology evolved through HTML 2.0, HTML 3.2, and HTML 4.01, culminating in the publication of **HTML5** in 2014 by the W3C consortium, integrating built-in video player capabilities, dynamic structural tags, and local memory caches.</p>
+                </section>
+
+                <hr class="border-secondary my-5">
+
+                <!-- Section 2: Core Features -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">Why HTML is Important</h2>
+                    <p>Without HTML, the web cannot exist. It serves as the core semantic foundation that search engines (like Google) crawl to index page contents, and accessibility screen-readers scan to read documents aloud to visually impaired students. Writing clean, semantic HTML5 is a prerequisite to master search engine optimization (SEO) and web standards compliance.</p>
+                    
+                    <h3 class="h5 text-white mt-4">Main Features of HTML5</h3>
+                    <ul class="text-secondary ps-4">
+                        <li class="mb-2"><strong class="text-white">Semantic Layout Elements:</strong> Use tags like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;section&gt;</code>, and <code>&lt;footer&gt;</code> instead of meaningless divs.</li>
+                        <li class="mb-2"><strong class="text-white">Built-in Media Players:</strong> Render audio/video assets natively using <code>&lt;audio&gt;</code> and <code>&lt;video&gt;</code> without third-party plugins.</li>
+                        <li class="mb-2"><strong class="text-white">Storage APIs:</strong> Cache data client-side in the browser using session storage or permanent key-value local storage.</li>
+                    </ul>
+                </section>
+
+                <hr class="border-secondary my-5">
+
+                <!-- Section 3: Syntax Sandbox -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">Syntax Sandbox & Examples</h2>
+                    <p>Review standard HTML document declarations. Tweak fields locally and copy code snippets directly to run in your workspace editor.</p>
+
+                    <!-- Code block mockup -->
+                    <div class="code-sandbox-mockup">
+                        <div class="sandbox-header">
+                            <div class="sandbox-dots">
+                                <span class="sandbox-dot red"></span>
+                                <span class="sandbox-dot yellow"></span>
+                                <span class="sandbox-dot green"></span>
+                            </div>
+                            <span class="sandbox-filename"><i class="fab fa-html5 text-danger"></i> index.html</span>
+                            <button class="sandbox-copy-btn"><i class="far fa-copy"></i> Copy Code</button>
+                        </div>
+                        <pre><code><span class="code-comment">&lt;!-- CodeVerse Academy - HTML5 Semantic Document --&gt;</span>
+<span class="code-keyword">&lt;!DOCTYPE html&gt;</span>
+<span class="code-tag">&lt;html</span> <span class="code-attr">lang</span>=<span class="code-string">"en"</span><span class="code-tag">&gt;</span>
+<span class="code-tag">&lt;head&gt;</span>
+    <span class="code-tag">&lt;meta</span> <span class="code-attr">charset</span>=<span class="code-string">"UTF-8"</span><span class="code-tag">&gt;</span>
+    <span class="code-tag">&lt;title&gt;</span>Semantic Page Layout<span class="code-tag">&lt;/title&gt;</span>
+<span class="code-tag">&lt;/head&gt;</span>
+<span class="code-tag">&lt;body&gt;</span>
+    <span class="code-tag">&lt;header&gt;</span>
+        <span class="code-tag">&lt;h1&gt;</span>Welcome to CodeVerse<span class="code-tag">&lt;/h1&gt;</span>
+    <span class="code-tag">&lt;/header&gt;</span>
+    
+    <span class="code-tag">&lt;main&gt;</span>
+        <span class="code-tag">&lt;section&gt;</span>
+            <span class="code-tag">&lt;h2&gt;</span>Our Philosophy<span class="code-tag">&lt;/h2&gt;</span>
+            <span class="code-tag">&lt;p&gt;</span>Master standard semantic web architectures.<span class="code-tag">&lt;/p&gt;</span>
+        <span class="code-tag">&lt;/section&gt;</span>
+    <span class="code-tag">&lt;/main&gt;</span>
+<span class="code-tag">&lt;/body&gt;</span>
+<span class="code-tag">&lt;/html&gt;</span></code></pre>
+                    </div>
+                </section>
+
+                <hr class="border-secondary my-5">
+
+                <!-- Section 4: Real-world usages & tips -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">Real World Usage</h2>
+                    <p>Every major interface online (including Wikipedia, Google, YouTube, and Amazon) uses HTML as its base presentation framework. Standard accessibility compliance guidelines require that structural tags match their semantic purposes, enabling mobile viewport responsiveness and reliable search tags indexing.</p>
+
+                    <h3 class="h5 text-white mt-4">Mastery Tips</h3>
+                    <ul class="text-secondary ps-4">
+                        <li class="mb-2">Never use nested structural divs when standard semantic block selectors (like <code>&lt;article&gt;</code> or <code>&lt;aside&gt;</code>) apply.</li>
+                        <li class="mb-2">Always provide concise, readable image labels using the <code>alt</code> attribute to ensure absolute compliance with web accessibility standards.</li>
+                        <li class="mb-2">Utilize appropriate form selectors like <code>type="email"</code> or <code>required</code> to prompt built-in validation messages on submission automatically.</li>
+                    </ul>
+                </section>
+
+                <!-- Page routing navigation -->
+                <div class="d-flex justify-content-between align-items-center mt-5 pt-4 border-top border-secondary">
+                    <a href="index.html" class="btn-outline-neon"><i class="fas fa-home"></i> Home</a>
+                    <a href="css.html" class="btn-neon">Next Tech: CSS3 <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Right pane: Quick facts & checklist tracker widget -->
+            <div class="col-lg-4">
+                <div class="sticky-top" style="top: 100px; z-index: 10;">
+                    <!-- Quick facts card -->
+                    <div class="quick-facts-card glass-panel mb-4" data-aos="fade-left">
+                        <h3 class="quick-facts-title">HTML Quick Facts</h3>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Creator:</span>
+                            <span class="quick-fact-val">Tim Berners-Lee</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Released:</span>
+                            <span class="quick-fact-val">1993</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Primary Role:</span>
+                            <span class="quick-fact-val">Layout Structure</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Version:</span>
+                            <span class="quick-fact-val">HTML5</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Difficulty:</span>
+                            <span class="quick-fact-val"><span class="difficulty-badge diff-easy">Easy</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Stateful checkmark lesson widget -->
+                    <div class="lesson-checklist-box glass-panel m-0" data-aos="fade-left" data-aos-delay="100">
+                        <h3 class="quick-facts-title mb-3"><i class="fas fa-tasks text-accent"></i> Master Checklists</h3>
+                        <p class="text-secondary small mb-3">Tackle these lesson topics. Ticking them updates your global progress indicator instantly!</p>
+                        
+                        <div class="lesson-check-item">
+                            <input type="checkbox" class="lesson-check-input">
+                            <div class="ms-1">
+                                <span class="lesson-check-text fw-semibold">Web Basics & Layouts</span>
+                                <span class="lesson-check-desc">Understand file cycles, directories structure, and standard document tags.</span>
+                            </div>
+                        </div>
+
+                        <div class="lesson-check-item">
+                            <input type="checkbox" class="lesson-check-input">
+                            <div class="ms-1">
+                                <span class="lesson-check-text fw-semibold">Semantic Markers</span>
+                                <span class="lesson-check-desc">Utilize structural tags like header, article, and section correctly.</span>
+                            </div>
+                        </div>
+
+                        <div class="lesson-check-item">
+                            <input type="checkbox" class="lesson-check-input">
+                            <div class="ms-1">
+                                <span class="lesson-check-text fw-semibold">Dynamic Forms Elements</span>
+                                <span class="lesson-check-desc">Build web validation inputs grids with action targets and types.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-custom">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <a href="index.html" class="navbar-brand-custom">
+                    <i class="fas fa-cubes"></i> Code<span>Verse</span>
+                </a>
+                <p class="footer-desc">Master full-stack web development through interactive guides, responsive timelines, real-world templates, and instant learning checkpoints.</p>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-btn" aria-label="Github Link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Linkedin Link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Twitter Link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Youtube Link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h5 class="footer-column-title">Curriculum</h5>
+                <ul class="footer-links-list">
+                    <li><a href="classes.html">Beginner Path</a></li>
+                    <li><a href="classes.html">Intermediate Path</a></li>
+                    <li><a href="classes.html">Advanced Path</a></li>
+                    <li><a href="roadmap.html">Interactive Roadmap</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Resources</h5>
+                <ul class="footer-links-list">
+                    <li><a href="resources.html">Cheat Sheets</a></li>
+                    <li><a href="tutorials.html">Practice Tutorials</a></li>
+                    <li><a href="projects.html">Starter Projects</a></li>
+                    <li><a href="resources.html#faq-section">Student FAQs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Academy</h5>
+                <ul class="footer-links-list">
+                    <li><a href="about.html">About Web Dev</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                    <li><a href="about.html#frontend-dev">Frontend Path</a></li>
+                    <li><a href="about.html#backend-dev">Backend Path</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div>&copy; 2026 CodeVerse Academy. All rights reserved. Created for developers of the future.</div>
+            <div class="d-flex gap-3">
+                <a href="#" class="text-secondary text-decoration-none hover-white">Terms</a>
+                <a href="#" class="text-secondary text-decoration-none hover-white">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Scroll back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            easing: 'ease-out-quad'
+        });
+    </script>
+</body>
+</html>

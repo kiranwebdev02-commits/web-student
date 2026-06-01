@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeVerse Academy - Master Web Development</title>
+    <meta name="description" content="Master HTML, CSS, JavaScript, Python, PHP, React, Node.js and more with interactive roadmaps, tutorials, projects, and stateful learning progress checkers.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2306B6D4'><path d='M24 12l-5.657 5.657-1.414-1.414L21.172 12l-4.243-4.243 1.414-1.414L24 12zM2.828 12l4.243 4.243-1.414 1.414L0 12l5.657-5.657 1.414 1.414L2.828 12zm9.637 7H10.12l3.75-14h2.365l-3.75 14z'/></svg>">
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Sticky Glass Navbar -->
+    <nav class="navbar-custom">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand-custom" id="nav-logo">
+                <i class="fas fa-cubes"></i> Code<span>Verse</span>
+            </a>
+            
+            <ul class="nav-menu-custom">
+                <li><a href="index.html" class="nav-link-custom">Home</a></li>
+                <!-- <li><a href="classes.html" class="nav-link-custom">Classes</a></li>
+                <li><a href="tutorials.html" class="nav-link-custom">Tutorials</a></li> -->
+                <li><a href="index.html#technologies-section" class="nav-link-custom">Technologies</a></li>
+                <li><a href="roadmap.html" class="nav-link-custom">Roadmap</a></li>
+                <li><a href="projects.html" class="nav-link-custom">Projects</a></li>
+                <li><a href="resources.html" class="nav-link-custom">Resources</a></li>
+                <li><a href="about.html" class="nav-link-custom">About</a></li>
+                <li><a href="contact.html" class="nav-link-custom">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Search Bar -->
+                <div class="nav-search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="global-search-input" placeholder="Search lessons...">
+                </div>
+
+                <!-- Learning Progress -->
+                <div class="nav-progress-indicator" title="Your overall Academy learning completion percentage">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span id="nav-progress-text">0%</span>
+                </div>
+
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle dark/light theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger-custom" aria-label="Toggle mobile navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <canvas id="hero-particles"></canvas>
+        
+        <!-- Floating Technology Symbols -->
+        <div class="floating-tech-icons">
+            <div class="floating-icon i-html" title="HTML5"><i class="fab fa-html5"></i></div>
+            <div class="floating-icon i-css" title="CSS3"><i class="fab fa-css3-alt"></i></div>
+            <div class="floating-icon i-js" title="JavaScript"><i class="fab fa-js-square"></i></div>
+            <div class="floating-icon i-react" title="React"><i class="fab fa-react"></i></div>
+            <div class="floating-icon i-node" title="Node.js"><i class="fab fa-node-js"></i></div>
+            <div class="floating-icon i-python" title="Python"><i class="fab fa-python"></i></div>
+        </div>
+
+        <div class="hero-content" data-aos="zoom-in" data-aos-duration="1000">
+            <h1 class="hero-heading">
+                Master Web Development<br>
+                From <span class="gradient-text" id="typing-text">Beginner To Advanced</span>
+            </h1>
+            <p class="hero-subheading">
+                Learn HTML, CSS, JavaScript, PHP, MySQL, Python, React, Node.js, and modern frameworks with visual guides, interactive timelines, and step-by-step masterclass checkpoints.
+            </p>
+            <div class="hero-actions">
+                <a href="classes.html" class="btn-neon"><i class="fas fa-rocket"></i> Start Learning</a>
+                <a href="#technologies-section" class="btn-outline-neon"><i class="fas fa-cubes"></i> Explore Technologies</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Technologies Grid Section -->
+    <section class="tech-section" id="technologies-section">
+        <div class="section-title-wrap" data-aos="fade-up">
+            <h2 class="section-title">Explore Core <span class="gradient-text">Technologies</span></h2>
+            <p class="section-subtitle">Select a technology to view interactive roadmaps, histories, real-world application examples, and test your syntax skills.</p>
+        </div>
+
+        <!-- Filter and Search controls -->
+        <div class="row mb-5 justify-content-center align-items-center g-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="col-lg-7">
+                <div class="filter-container">
+                    <button class="filter-btn active" data-filter="all">All Techs</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                    <button class="filter-btn" data-filter="database">Database</button>
+                    <button class="filter-btn" data-filter="tool">Developer Tools</button>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="position-relative">
+                    <input type="text" id="tech-search-input" class="form-control-custom w-100" placeholder="Filter by keyword (e.g. React)..." style="padding-left: 2.75rem;">
+                    <i class="fas fa-search text-muted position-absolute" style="left: 1.25rem; top: 50%; transform: translateY(-50%);"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Technology Cards Grid -->
+        <div class="tech-grid">
+            <!-- HTML Card -->
+            <div class="tech-grid-item filterable-item" data-category="frontend" data-aos="fade-up">
+                <div class="tech-card" onclick="window.location.href='html.html'">
+                    <div class="tech-card-header">
+                        <div class="tech-icon-box" style="color: #E34F26;"><i class="fab fa-html5"></i></div>
+                        <span class="difficulty-badge diff-easy">Easy</span>
+                    </div>
+                    <h3 class="tech-card-title">HTML5</h3>
+                    <p class="tech-card-description">The skeleton of the Web. Learn how to structure websites using semantic documents, sections, audio, video, and forms.</p>
+                    <div class="tech-card-footer">
+                        <span class="card-learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+                        <div class="completion-check-icon" id="check-html" title="Completed"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CSS Card -->
+            <div class="tech-grid-item filterable-item" data-category="frontend" data-aos="fade-up" data-aos-delay="100">
+                <div class="tech-card" onclick="window.location.href='css.html'">
+                    <div class="tech-card-header">
+                        <div class="tech-icon-box" style="color: #1572B6;"><i class="fab fa-css3-alt"></i></div>
+                        <span class="difficulty-badge diff-easy">Easy</span>
+                    </div>
+                    <h3 class="tech-card-title">CSS3</h3>
+                    <p class="tech-card-description">The skin of the Web. Master flexbox layouts, grid formatting, animation models, custom values, and responsive styles.</p>
+                    <div class="tech-card-footer">
+                        <span class="card-learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+                        <div class="completion-check-icon" id="check-css" title="Completed"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JS Card -->
+            <div class="tech-grid-item filterable-item" data-category="frontend" data-aos="fade-up" data-aos-delay="200">
+                <div class="tech-card" onclick="window.location.href='javascript.html'">
+                    <div class="tech-card-header">
+                        <div class="tech-icon-box" style="color: #F7DF1E;"><i class="fab fa-js-square"></i></div>
+                        <span class="difficulty-badge diff-medium">Medium</span>
+                    </div>
+                    <h3 class="tech-card-title">JavaScript</h3>
+                    <p class="tech-card-description">The muscle of the Web. Master DOM structures, variables, fetch API calls, async systems, and interactive logic.</p>
+                    <div class="tech-card-footer">
+                        <span class="card-learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+                        <div class="completion-check-icon" id="check-js" title="Completed"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bootstrap Card -->
+            <div class="tech-grid-item filterable-item" data-category="frontend" data-aos="fade-up">
+                <div class="tech-card" onclick="window.location.href='bootstrap.html'">
+                    <div class="tech-card-header">
+                        <div class="tech-icon-box" style="color: #7952B3;"><i class="fab fa-bootstrap"></i></div>
+                        <span class="difficulty-badge diff-easy">Easy</span>
+                    </div>
+                    <h3 class="tech-card-title">Bootstrap 5</h3>
+                    <p class="tech-card-description">Premium frontend UI framework. Create extremely fast mobile-responsive web grids, forms, menus, and typography.</p>
+                    <div class="tech-card-footer">
+                        <span class="card-learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+                        <div class="completion-check-icon" id="check-bootstrap" title="Completed"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- jQuery Card -->
+            <div class="tech-grid-item filterable-item" data-category="frontend" data-aos="fade-up" data-aos-delay="100">
+                <div class="tech-card" onclick="window.location.href='jquery.html'">
+                    <div class="tech-card-header">
+                        <div class="tech-icon-box" style="color: #0769AD;"><i class="fas fa-puzzle-piece"></i></div>
+                        <span class="difficulty-badge diff-easy">Easy</span>
+                    </div>
+                    <h3 class="tech-card-title">jQuery</h3>
+                    <p class="tech-card-description">Fast, light JavaScript shorthand library. Write dynamic AJAX updates, event handlers, and elegant scroll fades with minimal lines.</p>
+                    <div class="tech-card-footer">
+                        <span class="card-learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+                        <div class="completion-check-icon" id="check-jquery" title="Completed"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PHP Card -->
+            <div class="tech-grid-item filterable-item" data-category="backend" data-aos="fade-up" data-aos-delay="200">
+                <div class="tech-card" onclick="window.location.href='php.html'">
+                    <div class="tech-card-header">
+                        <div class="tech-icon-box" style="color: #777BB4;"><i class="fab fa-php"></i></div>
+                        <span class="difficulty-badge diff-medium">Medium</span>
+                    </div>
+                    <h3 class="tech-card-title">PHP</h3>
+                    <p class="tech-card-description">Classic server side parser scripting language. Handle secure form variables, sessions, and dynamic data outputs directly from database systems.</p>
+                    <div class="tech-card-footer">
+                        <span class="card-learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+                        <div class="completion-check-icon" id="check-php" title="Completed"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MySQL Card -->
+            <div class="tech-grid-item filterable-item" data-category="backend database" data-aos="fade-up">
+                <div class="tech-card" onclick="window.location.href='mysql.html'">
+                    <div class="tech-card-header">
+                        <div class="tech-icon-box" style="color: #4479A1;"><i class="fas fa-database"></i></div>
+                        <span class="difficulty-badge diff-medium">Medium</span>
+                    </div>
+                    <h3 class="tech-card-title">MySQL</h3>
+                    <p class="tech-card-description">Relational database systems. Manage tables, insert variables, select relations, construct foreign indices, and run queries with precision.</p>
+                    <div class="tech-card-footer">
+                        <span class="card-learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+                        <div class="completion-check-icon" id="check-mysql" title="Completed"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Python Card -->
+            <div class="tech-grid-item filterable-item" data-category="backend" data-aos="fade-up" data-aos-delay="100">
+                <div class="tech-card" onclick="window.location.href='python.html'">
+                    <div class="tech-card-header">
+                        <div class="tech-icon-box" style="color: #3776AB;"><i class="fab fa-python"></i></div>
+                        <span class="difficulty-badge diff-medium">Medium</span>
+                    </div>
+                    <h3 class="tech-card-title">Python</h3>
+                    <p class="tech-card-description">The multi-tool language. Create web servers with Flask/Django, process lists, and execute back-end microservices.</p>
+                    <div class="tech-card-footer">
+                        <span class="card-learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+                        <div class="completion-check-icon" id="check-python" title="Completed"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- React Card -->
+            <div class="tech-grid-item filterable-item" data-category="frontend" data-aos="fade-up" data-aos-delay="200">
+                <div class="tech-card" onclick="window.location.href='react.html'">
+                    <div class="tech-card-header">
+                        <div class="tech-icon-box" style="color: #61DAFB;"><i class="fab fa-react"></i></div>
+                        <span class="difficulty-badge diff-hard">Hard</span>
+                    </div>
+                    <h3 class="tech-card-title">React</h3>
+                    <p class="tech-card-description">Component building system. Understand JSX, responsive state changes, properties, effect hooks, and interactive client-side routing.</p>
+                    <div class="tech-card-footer">
+                        <span class="card-learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+                        <div class="completion-check-icon" id="check-react" title="Completed"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Node Card -->
+            <div class="tech-grid-item filterable-item" data-category="backend" data-aos="fade-up">
+                <div class="tech-card" onclick="window.location.href='node.html'">
+                    <div class="tech-card-header">
+                        <div class="tech-icon-box" style="color: #339933;"><i class="fab fa-node-js"></i></div>
+                        <span class="difficulty-badge diff-hard">Hard</span>
+                    </div>
+                    <h3 class="tech-card-title">Node.js</h3>
+                    <p class="tech-card-description">JavaScript engine on server. Build dynamic backend routing, handle stream pipes, create Express servers, and structure NPM packages.</p>
+                    <div class="tech-card-footer">
+                        <span class="card-learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+                        <div class="completion-check-icon" id="check-node" title="Completed"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- APIs Card -->
+            <div class="tech-grid-item filterable-item" data-category="backend tool" data-aos="fade-up" data-aos-delay="100">
+                <div class="tech-card" onclick="window.location.href='apis.html'">
+                    <div class="tech-card-header">
+                        <div class="tech-icon-box" style="color: #06B6D4;"><i class="fas fa-network-wired"></i></div>
+                        <span class="difficulty-badge diff-medium">Medium</span>
+                    </div>
+                    <h3 class="tech-card-title">APIs</h3>
+                    <p class="tech-card-description">Communication links. Design, construct, and query professional RESTful services with JSON parameters, header checks, and authorization.</p>
+                    <div class="tech-card-footer">
+                        <span class="card-learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+                        <div class="completion-check-icon" id="check-apis" title="Completed"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Web Scraping Card -->
+            <div class="tech-grid-item filterable-item" data-category="backend" data-aos="fade-up" data-aos-delay="200">
+                <div class="tech-card" onclick="window.location.href='scraping.html'">
+                    <div class="tech-card-header">
+                        <div class="tech-icon-box" style="color: #FF5722;"><i class="fas fa-spider"></i></div>
+                        <span class="difficulty-badge diff-medium">Medium</span>
+                    </div>
+                    <h3 class="tech-card-title">Web Scraping</h3>
+                    <p class="tech-card-description">Gather offline database records. Extract structural data from nested HTML nodes using BeautifulSoup, request parameters, or automated scripts.</p>
+                    <div class="tech-card-footer">
+                        <span class="card-learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+                        <div class="completion-check-icon" id="check-scraping" title="Completed"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Git GitHub Card -->
+            <div class="tech-grid-item filterable-item" data-category="tool" data-aos="fade-up">
+                <div class="tech-card" onclick="window.location.href='git.html'">
+                    <div class="tech-card-header">
+                        <div class="tech-icon-box" style="color: #F05032;"><i class="fab fa-git-alt"></i></div>
+                        <span class="difficulty-badge diff-easy">Easy</span>
+                    </div>
+                    <h3 class="tech-card-title">Git & GitHub</h3>
+                    <p class="tech-card-description">Collaboration control systems. Structure commit histories, control code forks, resolve merge clashes, and deploy software repositories.</p>
+                    <div class="tech-card-footer">
+                        <span class="card-learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+                        <div class="completion-check-icon" id="check-git" title="Completed"><i class="fas fa-check"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stateful Learning Progress Tracker Dashboard -->
+    <section class="progress-widget-wrap">
+        <div class="progress-widget glass-panel" data-aos="fade-up">
+            <div class="progress-widget-header">
+                <h2 class="progress-widget-title">Academy Learning <span class="gradient-text">Dashboard</span></h2>
+                <p class="text-secondary">Your state is tracked automatically! Tackle the learning checkboxes inside the technology modules to boost your score.</p>
+            </div>
+            
+            <div class="progress-bar-container-large">
+                <div class="progress-bar-fill-large" id="large-progress-fill"></div>
+            </div>
+
+            <div class="progress-stats-grid">
+                <div class="progress-stat-card">
+                    <div class="progress-stat-number" id="large-progress-percent">0%</div>
+                    <div class="progress-stat-label">Total Completion</div>
+                </div>
+                <div class="progress-stat-card">
+                    <div class="progress-stat-number" id="large-progress-count">0 / 39</div>
+                    <div class="progress-stat-label">Lessons Mastered</div>
+                </div>
+                <div class="progress-stat-card">
+                    <div class="progress-stat-number" id="completed-tech-count">0</div>
+                    <div class="progress-stat-label">Technologies Completed</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-custom">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <a href="index.html" class="navbar-brand-custom">
+                    <i class="fas fa-cubes"></i> Code<span>Verse</span>
+                </a>
+                <p class="footer-desc">Master full-stack web development through interactive guides, responsive timelines, real-world templates, and instant learning checkpoints.</p>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-btn" aria-label="Github Link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Linkedin Link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Twitter Link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Youtube Link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h5 class="footer-column-title">Curriculum</h5>
+                <ul class="footer-links-list">
+                    <li><a href="classes.html">Beginner Path</a></li>
+                    <li><a href="classes.html">Intermediate Path</a></li>
+                    <li><a href="classes.html">Advanced Path</a></li>
+                    <li><a href="roadmap.html">Interactive Roadmap</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Resources</h5>
+                <ul class="footer-links-list">
+                    <li><a href="resources.html">Cheat Sheets</a></li>
+                    <li><a href="tutorials.html">Practice Tutorials</a></li>
+                    <li><a href="projects.html">Starter Projects</a></li>
+                    <li><a href="resources.html#faq-section">Student FAQs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Academy</h5>
+                <ul class="footer-links-list">
+                    <li><a href="about.html">About Web Dev</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                    <li><a href="about.html#frontend-dev">Frontend Path</a></li>
+                    <li><a href="about.html#backend-dev">Backend Path</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div>&copy; 2026 CodeVerse Academy. All rights reserved. Created for developers of the future.</div>
+            <div class="d-flex gap-3">
+                <a href="#" class="text-secondary text-decoration-none hover-white">Terms</a>
+                <a href="#" class="text-secondary text-decoration-none hover-white">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Scroll back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            easing: 'ease-out-quad'
+        });
+    </script>
+</body>
+</html>

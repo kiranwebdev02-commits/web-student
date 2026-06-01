@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Tracks - CodeVerse Academy</title>
+    <meta name="description" content="Explore our structured web development curriculum from Beginner HTML/CSS to Advanced Full Stack architectures and API authentication methods.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2306B6D4'><path d='M24 12l-5.657 5.657-1.414-1.414L21.172 12l-4.243-4.243 1.414-1.414L24 12zM2.828 12l4.243 4.243-1.414 1.414L0 12l5.657-5.657 1.414 1.414L2.828 12zm9.637 7H10.12l3.75-14h2.365l-3.75 14z'/></svg>">
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Sticky Glass Navbar -->
+    <nav class="navbar-custom">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand-custom" id="nav-logo">
+                <i class="fas fa-cubes"></i> Code<span>Verse</span>
+            </a>
+            
+            <ul class="nav-menu-custom">
+                <li><a href="index.html" class="nav-link-custom">Home</a></li>
+                <li><a href="classes.html" class="nav-link-custom">Classes</a></li>
+                <li><a href="tutorials.html" class="nav-link-custom">Tutorials</a></li>
+                <li><a href="index.html#technologies-section" class="nav-link-custom">Technologies</a></li>
+                <li><a href="roadmap.html" class="nav-link-custom">Roadmap</a></li>
+                <li><a href="projects.html" class="nav-link-custom">Projects</a></li>
+                <li><a href="resources.html" class="nav-link-custom">Resources</a></li>
+                <li><a href="about.html" class="nav-link-custom">About</a></li>
+                <li><a href="contact.html" class="nav-link-custom">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Search Bar -->
+                <div class="nav-search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="global-search-input" placeholder="Search lessons...">
+                </div>
+
+                <!-- Learning Progress -->
+                <div class="nav-progress-indicator" title="Your overall Academy learning completion percentage">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span id="nav-progress-text">0%</span>
+                </div>
+
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle dark/light theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger-custom" aria-label="Toggle mobile navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Classes Curriculum Core -->
+    <main class="classes-section">
+        <div class="section-title-wrap" data-aos="fade-up">
+            <h1 class="section-title">Structured Learning <span class="gradient-text">Curriculum</span></h1>
+            <p class="section-subtitle">Follow our industry-vetted learning paths designed to take you from writing your first line of code to designing production-grade cloud services.</p>
+        </div>
+
+        <!-- Track 1: Beginner -->
+        <div class="class-category-header" data-aos="fade-right">
+            <h2 class="class-category-title"><i class="fas fa-seedling text-success me-2"></i> Beginner Track</h2>
+            <p class="text-secondary mb-0">Learn the fundamental concepts of structural layout, file paths, semantic markup, and dynamic visual layouts.</p>
+        </div>
+        
+        <div class="class-grid">
+            <!-- Class 1 -->
+            <div class="class-card glass-panel" data-aos="fade-up">
+                <div class="class-meta">
+                    <div class="class-duration"><i class="far fa-clock"></i> 4 Weeks</div>
+                    <span class="difficulty-badge diff-easy">Intro</span>
+                </div>
+                <h3 class="class-card-title">Introduction to Web Development</h3>
+                <p class="class-card-desc">Learn how the web functions. Understand client-server cycles, browser rendering engines, file management, domain name servers, and local web setups.</p>
+                <a href="about.html" class="btn-neon mt-auto">Start Learning</a>
+            </div>
+
+            <!-- Class 2 -->
+            <div class="class-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+                <div class="class-meta">
+                    <div class="class-duration"><i class="far fa-clock"></i> 6 Weeks</div>
+                    <span class="difficulty-badge diff-easy">HTML</span>
+                </div>
+                <h3 class="class-card-title">HTML Basics</h3>
+                <p class="class-card-desc">Master semantic documents. Build structural frameworks using divs, text nodes, input grids, layout anchors, tabular columns, and media tags.</p>
+                <a href="html.html" class="btn-neon mt-auto">Start Learning</a>
+            </div>
+
+            <!-- Class 3 -->
+            <div class="class-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+                <div class="class-meta">
+                    <div class="class-duration"><i class="far fa-clock"></i> 8 Weeks</div>
+                    <span class="difficulty-badge diff-easy">CSS</span>
+                </div>
+                <h3 class="class-card-title">CSS Basics</h3>
+                <p class="class-card-desc">Styling elements from scratch. Learn properties, the box-model theory, standard layout selections, responsive media filters, and colors.</p>
+                <a href="css.html" class="btn-neon mt-auto">Start Learning</a>
+            </div>
+        </div>
+
+        <!-- Track 2: Intermediate -->
+        <div class="class-category-header" data-aos="fade-right">
+            <h2 class="class-category-title"><i class="fas fa-sliders-h text-warning me-2"></i> Intermediate Track</h2>
+            <p class="text-secondary mb-0">Transform basic styles into responsive, interactive layouts using JavaScript DOM manipulation and rapid grid architectures.</p>
+        </div>
+
+        <div class="class-grid">
+            <!-- Class 4 -->
+            <div class="class-card glass-panel" data-aos="fade-up">
+                <div class="class-meta">
+                    <div class="class-duration"><i class="far fa-clock"></i> 10 Weeks</div>
+                    <span class="difficulty-badge diff-medium">JS DOM</span>
+                </div>
+                <h3 class="class-card-title">JavaScript DOM</h3>
+                <p class="class-card-desc">Bring pages to life. Master document query selectors, click handlers, variable updates, nested loops, conditional branches, and storage arrays.</p>
+                <a href="javascript.html" class="btn-neon mt-auto">Start Learning</a>
+            </div>
+
+            <!-- Class 5 -->
+            <div class="class-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+                <div class="class-meta">
+                    <div class="class-duration"><i class="far fa-clock"></i> 6 Weeks</div>
+                    <span class="difficulty-badge diff-medium">Responsive</span>
+                </div>
+                <h3 class="class-card-title">Responsive Design</h3>
+                <p class="class-card-desc">Design for any viewport. Master modern Flexbox alignments, CSS Grid areas, fluid vector icons, and breakpoint media queries.</p>
+                <a href="css.html#responsive-section" class="btn-neon mt-auto">Start Learning</a>
+            </div>
+
+            <!-- Class 6 -->
+            <div class="class-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+                <div class="class-meta">
+                    <div class="class-duration"><i class="far fa-clock"></i> 5 Weeks</div>
+                    <span class="difficulty-badge diff-easy">Framework</span>
+                </div>
+                <h3 class="class-card-title">Bootstrap Grid</h3>
+                <p class="class-card-desc">Construct UI mockups rapidly. Learn container divisions, row/column grids, navigation toggles, modal dialogs, and alert indicators.</p>
+                <a href="bootstrap.html" class="btn-neon mt-auto">Start Learning</a>
+            </div>
+        </div>
+
+        <!-- Track 3: Advanced -->
+        <div class="class-category-header" data-aos="fade-right">
+            <h2 class="class-category-title"><i class="fas fa-crown text-danger me-2"></i> Advanced Track</h2>
+            <p class="text-secondary mb-0">Create robust back-ends, design efficient relational database schemes, secure endpoints, and build single-page apps.</p>
+        </div>
+
+        <div class="class-grid">
+            <!-- Class 7 -->
+            <div class="class-card glass-panel" data-aos="fade-up">
+                <div class="class-meta">
+                    <div class="class-duration"><i class="far fa-clock"></i> 12 Weeks</div>
+                    <span class="difficulty-badge diff-hard">Back-End</span>
+                </div>
+                <h3 class="class-card-title">PHP + MySQL Data Structures</h3>
+                <p class="class-card-desc">Relational dynamic storage. Design complete backend loops that query, select, write, delete, and update rows based on client calls.</p>
+                <a href="php.html" class="btn-neon mt-auto">Start Learning</a>
+            </div>
+
+            <!-- Class 8 -->
+            <div class="class-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+                <div class="class-meta">
+                    <div class="class-duration"><i class="far fa-clock"></i> 8 Weeks</div>
+                    <span class="difficulty-badge diff-medium">APIs</span>
+                </div>
+                <h3 class="class-card-title">APIs & Integrations</h3>
+                <p class="class-card-desc">Build connected microservices. Handle HTTP method variables (GET, POST), JSON body decodes, headers validation, and fetch queries.</p>
+                <a href="apis.html" class="btn-neon mt-auto">Start Learning</a>
+            </div>
+
+            <!-- Class 9 -->
+            <div class="class-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+                <div class="class-meta">
+                    <div class="class-duration"><i class="far fa-clock"></i> 14 Weeks</div>
+                    <span class="difficulty-badge diff-hard">Full-Stack</span>
+                </div>
+                <h3 class="class-card-title">Full Stack Architectures</h3>
+                <p class="class-card-desc">Production-grade systems. Master React client render logic coupled with robust Node/Express back-end routes and security models.</p>
+                <a href="node.html" class="btn-neon mt-auto">Start Learning</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-custom">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <a href="index.html" class="navbar-brand-custom">
+                    <i class="fas fa-cubes"></i> Code<span>Verse</span>
+                </a>
+                <p class="footer-desc">Master full-stack web development through interactive guides, responsive timelines, real-world templates, and instant learning checkpoints.</p>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-btn" aria-label="Github Link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Linkedin Link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Twitter Link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Youtube Link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h5 class="footer-column-title">Curriculum</h5>
+                <ul class="footer-links-list">
+                    <li><a href="classes.html">Beginner Path</a></li>
+                    <li><a href="classes.html">Intermediate Path</a></li>
+                    <li><a href="classes.html">Advanced Path</a></li>
+                    <li><a href="roadmap.html">Interactive Roadmap</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Resources</h5>
+                <ul class="footer-links-list">
+                    <li><a href="resources.html">Cheat Sheets</a></li>
+                    <li><a href="tutorials.html">Practice Tutorials</a></li>
+                    <li><a href="projects.html">Starter Projects</a></li>
+                    <li><a href="resources.html#faq-section">Student FAQs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Academy</h5>
+                <ul class="footer-links-list">
+                    <li><a href="about.html">About Web Dev</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                    <li><a href="about.html#frontend-dev">Frontend Path</a></li>
+                    <li><a href="about.html#backend-dev">Backend Path</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div>&copy; 2026 CodeVerse Academy. All rights reserved. Created for developers of the future.</div>
+            <div class="d-flex gap-3">
+                <a href="#" class="text-secondary text-decoration-none hover-white">Terms</a>
+                <a href="#" class="text-secondary text-decoration-none hover-white">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Scroll back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            easing: 'ease-out-quad'
+        });
+    </script>
+</body>
+</html>

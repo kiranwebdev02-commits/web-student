@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MySQL Relational Database Mastery Guide - CodeVerse Academy</title>
+    <meta name="description" content="Master MySQL relational databases. Learn table creations, select relationships joins, insert procedures, and checklist checkers.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2306B6D4'><path d='M24 12l-5.657 5.657-1.414-1.414L21.172 12l-4.243-4.243 1.414-1.414L24 12zM2.828 12l4.243 4.243-1.414 1.414L0 12l5.657-5.657 1.414 1.414L2.828 12zm9.637 7H10.12l3.75-14h2.365l-3.75 14z'/></svg>">
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Sticky Glass Navbar -->
+    <nav class="navbar-custom">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand-custom" id="nav-logo">
+                <i class="fas fa-cubes"></i> Code<span>Verse</span>
+            </a>
+            
+            <ul class="nav-menu-custom">
+                <li><a href="index.html" class="nav-link-custom">Home</a></li>
+                <!-- <li><a href="classes.html" class="nav-link-custom">Classes</a></li>
+                <li><a href="tutorials.html" class="nav-link-custom">Tutorials</a></li> -->
+                <li><a href="index.html#technologies-section" class="nav-link-custom">Technologies</a></li>
+                <li><a href="roadmap.html" class="nav-link-custom">Roadmap</a></li>
+                <li><a href="projects.html" class="nav-link-custom">Projects</a></li>
+                <li><a href="resources.html" class="nav-link-custom">Resources</a></li>
+                <li><a href="about.html" class="nav-link-custom">About</a></li>
+                <li><a href="contact.html" class="nav-link-custom">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Search Bar -->
+                <div class="nav-search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="global-search-input" placeholder="Search lessons...">
+                </div>
+
+                <!-- Learning Progress -->
+                <div class="nav-progress-indicator" title="Your overall Academy learning completion percentage">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span id="nav-progress-text">0%</span>
+                </div>
+
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle dark/light theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger-custom" aria-label="Toggle mobile navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header Hero -->
+    <header class="tech-details-hero d-flex align-items-center">
+        <div class="container text-center text-lg-start" data-aos="fade-up">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center justify-content-lg-start" style="background:transparent; padding:0;">
+                            <li class="breadcrumb-item"><a href="index.html" class="text-secondary text-decoration-none hover-white">Home</a></li>
+                            <li class="breadcrumb-item active text-white" aria-current="page">MySQL Mastery</li>
+                        </ol>
+                    </nav>
+                    <h1 class="display-3 fw-bold text-white mb-3">Master MySQL</h1>
+                    <p class="lead text-secondary mb-0">Learn how to create database tables grids, select relationships using inner joins, query rows, and manage indexes with precision.</p>
+                </div>
+                <div class="col-lg-4 d-flex justify-content-center mt-5 mt-lg-0">
+                    <div class="tech-details-logo" style="color: #4479A1;"><i class="fas fa-database"></i></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content layout -->
+    <main class="tech-details-container container">
+        <div class="row g-5">
+            <!-- Left pane: Core Article -->
+            <div class="col-lg-8" data-aos="fade-up">
+                <!-- Section 1: Intro -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">What is MySQL?</h2>
+                    <p>MySQL is an open-source **Relational Database Management System (RDBMS)**. It utilizes Structured Query Language (SQL) to execute database actions. While visual frontend pages display templates and backend scripts manage server loops, MySQL is the **memory vault** of web apps, holding tables of data securely across structural rows and columns.</p>
+                    
+                    <h3 class="h5 text-white mt-4">History of MySQL</h3>
+                    <p>MySQL was originally created by Swedish company MySQL AB, founded by David Axmark, Allan Larsson, and Michael "Monty" Widenius in 1995. The database was subsequently acquired by Sun Microsystems, which was later acquired by **Oracle Corporation** in 2010. Over three decades, MySQL has become the most widely used relational database engine globally, providing optimized indexing, foreign keys checking, and thread caching pools.</p>
+                </section>
+
+                <hr class="border-secondary my-5">
+
+                <!-- Section 2: Core Features -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">Why MySQL is Important</h2>
+                    <p>Web applications require persistent memory storage to function. MySQL provides reliable schemas models to save profiles, catalog items, and shopping cart records securely. It integrates natively with PHP, Node, and Python backend engines, running queries at lightning speeds under high user traffic loads.</p>
+                    
+                    <h3 class="h5 text-white mt-4">Main Features of MySQL</h3>
+                    <ul class="text-secondary ps-4">
+                        <li class="mb-2"><strong class="text-white">Structured Tables:</strong> Model profiles and data fields securely using predefined datatypes (`INT`, `VARCHAR`, `TIMESTAMP`).</li>
+                        <li class="mb-2"><strong class="text-white">Relational JOIN Queries:</strong> Merge data records dynamically from separate tables using index relations (`INNER JOIN`, `LEFT JOIN`).</li>
+                        <li class="mb-2"><strong class="text-white">Data Integrity Rules:</strong> Protect structural relations by defining primary key constraints and foreign index dependencies.</li>
+                    </ul>
+                </section>
+
+                <hr class="border-secondary my-5">
+
+                <!-- Section 3: Syntax Sandbox -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">Syntax Sandbox & Examples</h2>
+                    <p>Review standard table creation and select joining query commands below.</p>
+
+                    <!-- Code block mockup -->
+                    <div class="code-sandbox-mockup">
+                        <div class="sandbox-header">
+                            <div class="sandbox-dots">
+                                <span class="sandbox-dot red"></span>
+                                <span class="sandbox-dot yellow"></span>
+                                <span class="sandbox-dot green"></span>
+                            </div>
+                            <span class="sandbox-filename"><i class="fas fa-database text-primary"></i> query.sql</span>
+                            <button class="sandbox-copy-btn"><i class="far fa-copy"></i> Copy Code</button>
+                        </div>
+                        <pre><code><span class="code-comment">-- CodeVerse Academy - Create Table and Select with JOIN</span>
+<span class="code-keyword">CREATE TABLE</span> users (
+    id <span class="code-keyword">INT AUTO_INCREMENT PRIMARY KEY</span>,
+    username <span class="code-keyword">VARCHAR</span>(<span class="code-number">50</span>) <span class="code-keyword">NOT NULL</span>,
+    email <span class="code-keyword">VARCHAR</span>(<span class="code-number">100</span>) <span class="code-keyword">NOT NULL UNIQUE</span>
+);
+
+<span class="code-keyword">CREATE TABLE</span> orders (
+    order_id <span class="code-keyword">INT AUTO_INCREMENT PRIMARY KEY</span>,
+    user_id <span class="code-keyword">INT</span>,
+    product_name <span class="code-keyword">VARCHAR</span>(<span class="code-number">100</span>),
+    <span class="code-keyword">FOREIGN KEY</span> (user_id) <span class="code-keyword">REFERENCES</span> users(id)
+);
+
+<span class="code-comment">-- Query orders alongside their matching users</span>
+<span class="code-keyword">SELECT</span> users.username, orders.product_name 
+<span class="code-keyword">FROM</span> orders
+<span class="code-keyword">INNER JOIN</span> users <span class="code-keyword">ON</span> orders.user_id = users.id;</code></pre>
+                    </div>
+                </section>
+
+                <hr class="border-secondary my-5">
+
+                <!-- Section 4: Real-world usages & tips -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">Real World Usage</h2>
+                    <p>Huge portals (including Facebook, WordPress loops, Airbnb, and YouTube database channels) utilize SQL database networks to query user profiles and load structural elements dynamically. Proper index tuning makes query times instantaneous.</p>
+
+                    <h3 class="h5 text-white mt-4">Mastery Tips</h3>
+                    <ul class="text-secondary ps-4">
+                        <li class="mb-2">Always assign appropriate indexes to columns commonly used inside <code>WHERE</code> query filters to optimize fetch speeds.</li>
+                        <li class="mb-2">Utilize foreign key checks to block orphan row creation inside child tables automatically.</li>
+                        <li class="mb-2">Prefer prepared SELECT variables queries inside backend code to block SQL injection vulnerability leaks.</li>
+                    </ul>
+                </section>
+
+                <!-- Page routing navigation -->
+                <div class="d-flex justify-content-between align-items-center mt-5 pt-4 border-top border-secondary">
+                    <a href="php.html" class="btn-outline-neon"><i class="fas fa-arrow-left"></i> Previous: PHP</a>
+                    <a href="python.html" class="btn-neon">Next Tech: Python <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Right pane: Quick facts & checklist tracker widget -->
+            <div class="col-lg-4">
+                <div class="sticky-top" style="top: 100px; z-index: 10;">
+                    <!-- Quick facts card -->
+                    <div class="quick-facts-card glass-panel mb-4" data-aos="fade-left">
+                        <h3 class="quick-facts-title">MySQL Quick Facts</h3>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Creator:</span>
+                            <span class="quick-fact-val">Monty Widenius</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Released:</span>
+                            <span class="quick-fact-val">1995</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Primary Role:</span>
+                            <span class="quick-fact-val">Database RDBMS</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Version:</span>
+                            <span class="quick-fact-val">MySQL 8.0</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Difficulty:</span>
+                            <span class="quick-fact-val"><span class="difficulty-badge diff-medium">Medium</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Stateful checkmark lesson widget -->
+                    <div class="lesson-checklist-box glass-panel m-0" data-aos="fade-left" data-aos-delay="100">
+                        <h3 class="quick-facts-title mb-3"><i class="fas fa-tasks text-accent"></i> Master Checklists</h3>
+                        <p class="text-secondary small mb-3">Tackle these lesson topics. Ticking them updates your global progress indicator instantly!</p>
+                        
+                        <div class="lesson-check-item">
+                            <input type="checkbox" class="lesson-check-input">
+                            <div class="ms-1">
+                                <span class="lesson-check-text fw-semibold">Table Creation Schemas</span>
+                                <span class="lesson-check-desc">Master column datatypes, primary key variables, and schema layouts.</span>
+                            </div>
+                        </div>
+
+                        <div class="lesson-check-item">
+                            <input type="checkbox" class="lesson-check-input">
+                            <div class="ms-1">
+                                <span class="lesson-check-text fw-semibold">CRUD SQL Queries</span>
+                                <span class="lesson-check-desc">Write queries to SELECT, INSERT, UPDATE, and DELETE database rows.</span>
+                            </div>
+                        </div>
+
+                        <div class="lesson-check-item">
+                            <input type="checkbox" class="lesson-check-input">
+                            <div class="ms-1">
+                                <span class="lesson-check-text fw-semibold">Table Relationships JOINs</span>
+                                <span class="lesson-check-desc">Connect multiple datasets dynamically using INNER and LEFT JOIN statements.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-custom">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <a href="index.html" class="navbar-brand-custom">
+                    <i class="fas fa-cubes"></i> Code<span>Verse</span>
+                </a>
+                <p class="footer-desc">Master full-stack web development through interactive guides, responsive timelines, real-world templates, and instant learning checkpoints.</p>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-btn" aria-label="Github Link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Linkedin Link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Twitter Link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Youtube Link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h5 class="footer-column-title">Curriculum</h5>
+                <ul class="footer-links-list">
+                    <li><a href="classes.html">Beginner Path</a></li>
+                    <li><a href="classes.html">Intermediate Path</a></li>
+                    <li><a href="classes.html">Advanced Path</a></li>
+                    <li><a href="roadmap.html">Interactive Roadmap</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Resources</h5>
+                <ul class="footer-links-list">
+                    <li><a href="resources.html">Cheat Sheets</a></li>
+                    <li><a href="tutorials.html">Practice Tutorials</a></li>
+                    <li><a href="projects.html">Starter Projects</a></li>
+                    <li><a href="resources.html#faq-section">Student FAQs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Academy</h5>
+                <ul class="footer-links-list">
+                    <li><a href="about.html">About Web Dev</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                    <li><a href="about.html#frontend-dev">Frontend Path</a></li>
+                    <li><a href="about.html#backend-dev">Backend Path</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div>&copy; 2026 CodeVerse Academy. All rights reserved. Created for developers of the future.</div>
+            <div class="d-flex gap-3">
+                <a href="#" class="text-secondary text-decoration-none hover-white">Terms</a>
+                <a href="#" class="text-secondary text-decoration-none hover-white">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Scroll back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            easing: 'ease-out-quad'
+        });
+    </script>
+</body>
+</html>

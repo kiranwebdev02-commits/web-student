@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHP Server-Side Mastery Guide - CodeVerse Academy</title>
+    <meta name="description" content="Master server-side PHP scripting. Learn form validation loops, session cookies arrays, database query integrations, and checklist checkers.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2306B6D4'><path d='M24 12l-5.657 5.657-1.414-1.414L21.172 12l-4.243-4.243 1.414-1.414L24 12zM2.828 12l4.243 4.243-1.414 1.414L0 12l5.657-5.657 1.414 1.414L2.828 12zm9.637 7H10.12l3.75-14h2.365l-3.75 14z'/></svg>">
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Sticky Glass Navbar -->
+    <nav class="navbar-custom">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand-custom" id="nav-logo">
+                <i class="fas fa-cubes"></i> Code<span>Verse</span>
+            </a>
+            
+            <ul class="nav-menu-custom">
+                <li><a href="index.html" class="nav-link-custom">Home</a></li>
+                <!-- <li><a href="classes.html" class="nav-link-custom">Classes</a></li>
+                <li><a href="tutorials.html" class="nav-link-custom">Tutorials</a></li> -->
+                <li><a href="index.html#technologies-section" class="nav-link-custom">Technologies</a></li>
+                <li><a href="roadmap.html" class="nav-link-custom">Roadmap</a></li>
+                <li><a href="projects.html" class="nav-link-custom">Projects</a></li>
+                <li><a href="resources.html" class="nav-link-custom">Resources</a></li>
+                <li><a href="about.html" class="nav-link-custom">About</a></li>
+                <li><a href="contact.html" class="nav-link-custom">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Search Bar -->
+                <div class="nav-search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="global-search-input" placeholder="Search lessons...">
+                </div>
+
+                <!-- Learning Progress -->
+                <div class="nav-progress-indicator" title="Your overall Academy learning completion percentage">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span id="nav-progress-text">0%</span>
+                </div>
+
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle dark/light theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger-custom" aria-label="Toggle mobile navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header Hero -->
+    <header class="tech-details-hero d-flex align-items-center">
+        <div class="container text-center text-lg-start" data-aos="fade-up">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center justify-content-lg-start" style="background:transparent; padding:0;">
+                            <li class="breadcrumb-item"><a href="index.html" class="text-secondary text-decoration-none hover-white">Home</a></li>
+                            <li class="breadcrumb-item active text-white" aria-current="page">PHP Mastery</li>
+                        </ol>
+                    </nav>
+                    <h1 class="display-3 fw-bold text-white mb-3">Master PHP</h1>
+                    <p class="lead text-secondary mb-0">Learn how to capture client form arrays, manage dynamic session validation tokens, write functions loops, and build database queries routes.</p>
+                </div>
+                <div class="col-lg-4 d-flex justify-content-center mt-5 mt-lg-0">
+                    <div class="tech-details-logo" style="color: #777BB4;"><i class="fab fa-php"></i></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content layout -->
+    <main class="tech-details-container container">
+        <div class="row g-5">
+            <!-- Left pane: Core Article -->
+            <div class="col-lg-8" data-aos="fade-up">
+                <!-- Section 1: Intro -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">What is PHP?</h2>
+                    <p>PHP stands for **Hypertext Preprocessor** (originally Personal Home Page). It is an open-source, server-side scripting language designed specifically for web development. When a browser requests a page, the server compiles and parses PHP files, generating HTML layout wrappers dynamically before distributing them to the client browser.</p>
+                    
+                    <h3 class="h5 text-white mt-4">History of PHP</h3>
+                    <p>PHP was originally designed by Rasmus Lerdorf in 1994, compiled as a suite of Common Gateway Interface (CGI) binaries written in C. It was rewritten and standardized as an open-source script interpreter by Zeev Suraski and Andi Gutmans, establishing the Zend Engine. Over three decades, the technology standard evolved to drop performance lags and secure type scopes. **PHP 8**, released in 2020, introduced just-in-time compilation (JIT), match conditional branches, secure constructor properties, and strict typing validations.</p>
+                </section>
+
+                <hr class="border-secondary my-5">
+
+                <!-- Section 2: Core Features -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">Why PHP is Important</h2>
+                    <p>PHP powers a staggering percentage of active websites and web servers worldwide. It is the core programming engine that runs major web portals, forum grids, and content management systems (CMS) like **WordPress** and Drupal. Mastering PHP provides essential backend routing foundations and database integration pathways.</p>
+                    
+                    <h3 class="h5 text-white mt-4">Main Features of PHP 8+</h3>
+                    <ul class="text-secondary ps-4">
+                        <li class="mb-2"><strong class="text-white">Dynamic Form Handling:</strong> Capture GET and POST payload vectors securely using built-in global arrays: <code>$_POST['email']</code>.</li>
+                        <li class="mb-2"><strong class="text-white">Session Security:</strong> Manage user credentials validation across page loops securely using <code>session_start()</code> parameters.</li>
+                        <li class="mb-2"><strong class="text-white">Relational DB Drivers:</strong> Connect with SQL database servers easily using PHP Data Objects (PDO) classes.</li>
+                    </ul>
+                </section>
+
+                <hr class="border-secondary my-5">
+
+                <!-- Section 3: Syntax Sandbox -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">Syntax Sandbox & Examples</h2>
+                    <p>Review standard form input validations and PDO class connection procedures below.</p>
+
+                    <!-- Code block mockup -->
+                    <div class="code-sandbox-mockup">
+                        <div class="sandbox-header">
+                            <div class="sandbox-dots">
+                                <span class="sandbox-dot red"></span>
+                                <span class="sandbox-dot yellow"></span>
+                                <span class="sandbox-dot green"></span>
+                            </div>
+                            <span class="sandbox-filename"><i class="fab fa-php text-primary"></i> contact.php</span>
+                            <button class="sandbox-copy-btn"><i class="far fa-copy"></i> Copy Code</button>
+                        </div>
+                        <pre><code><span class="code-comment">&lt;?php
+// CodeVerse Academy - Server Form POST Sanitization</span>
+<span class="code-keyword">if</span> (<span class="code-attr">$_SERVER</span>[<span class="code-string">"REQUEST_METHOD"</span>] === <span class="code-string">"POST"</span>) {
+    <span class="code-comment">// Sanitize form input strings</span>
+    <span class="code-keyword">$name</span> = <span class="code-function">filter_input</span>(INPUT_POST, <span class="code-string">'name'</span>, FILTER_SANITIZE_SPECIAL_CHARS);
+    <span class="code-keyword">$email</span> = <span class="code-function">filter_input</span>(INPUT_POST, <span class="code-string">'email'</span>, FILTER_VALIDATE_EMAIL);
+    
+    <span class="code-keyword">if</span> (<span class="code-keyword">$name</span> &amp;&amp; <span class="code-keyword">$email</span>) {
+        <span class="code-keyword">echo</span> <span class="code-string">"JSON Response: Input verified. Hello "</span> . <span class="code-keyword">$name</span>;
+    } <span class="code-keyword">else</span> {
+        <span class="code-function">http_response_code</span>(<span class="code-number">400</span>);
+        <span class="code-keyword">echo</span> <span class="code-string">"Error: Input fields invalid."</span>;
+    }
+}
+<span class="code-comment">?&gt;</span></code></pre>
+                    </div>
+                </section>
+
+                <hr class="border-secondary my-5">
+
+                <!-- Section 4: Real-world usages & tips -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">Real World Usage</h2>
+                    <p>Massive portals and web stores (including Facebook, Wikipedia, and WordPress templates) rely on PHP to parse dynamic templates and manage server databases. It connects visual pages with persistent table grids smoothly.</p>
+
+                    <h3 class="h5 text-white mt-4">Mastery Tips</h3>
+                    <ul class="text-secondary ps-4">
+                        <li class="mb-2">Never insert raw POST user strings directly into SQL queries; always use PDO **prepared statements** to prevent SQL injection exploits.</li>
+                        <li class="mb-2">Configure <code>declare(strict_types=1);</code> at the top of PHP files to enforce strict datatype checking for function parameters.</li>
+                        <li class="mb-2">Utilize appropriate sanitation filters (like <code>FILTER_SANITIZE_EMAIL</code>) to clean user input data before storing it in records.</li>
+                    </ul>
+                </section>
+
+                <!-- Page routing navigation -->
+                <div class="d-flex justify-content-between align-items-center mt-5 pt-4 border-top border-secondary">
+                    <a href="jquery.html" class="btn-outline-neon"><i class="fas fa-arrow-left"></i> Previous: jQuery</a>
+                    <a href="mysql.html" class="btn-neon">Next Tech: MySQL <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Right pane: Quick facts & checklist tracker widget -->
+            <div class="col-lg-4">
+                <div class="sticky-top" style="top: 100px; z-index: 10;">
+                    <!-- Quick facts card -->
+                    <div class="quick-facts-card glass-panel mb-4" data-aos="fade-left">
+                        <h3 class="quick-facts-title">PHP Quick Facts</h3>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Creator:</span>
+                            <span class="quick-fact-val">Rasmus Lerdorf</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Released:</span>
+                            <span class="quick-fact-val">1994</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Primary Role:</span>
+                            <span class="quick-fact-val">Server Scripting</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Version:</span>
+                            <span class="quick-fact-val">PHP 8.3</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Difficulty:</span>
+                            <span class="quick-fact-val"><span class="difficulty-badge diff-medium">Medium</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Stateful checkmark lesson widget -->
+                    <div class="lesson-checklist-box glass-panel m-0" data-aos="fade-left" data-aos-delay="100">
+                        <h3 class="quick-facts-title mb-3"><i class="fas fa-tasks text-accent"></i> Master Checklists</h3>
+                        <p class="text-secondary small mb-3">Tackle these lesson topics. Ticking them updates your global progress indicator instantly!</p>
+                        
+                        <div class="lesson-check-item">
+                            <input type="checkbox" class="lesson-check-input">
+                            <div class="ms-1">
+                                <span class="lesson-check-text fw-semibold">Server-Side Loops & Types</span>
+                                <span class="lesson-check-desc">Master arrays structures, variables scopes, conditions, and match branches.</span>
+                            </div>
+                        </div>
+
+                        <div class="lesson-check-item">
+                            <input type="checkbox" class="lesson-check-input">
+                            <div class="ms-1">
+                                <span class="lesson-check-text fw-semibold">Secure Form Sanitization</span>
+                                <span class="lesson-check-desc">Read POST vectors, filter bad headers, and parse email validations.</span>
+                            </div>
+                        </div>
+
+                        <div class="lesson-check-item">
+                            <input type="checkbox" class="lesson-check-input">
+                            <div class="ms-1">
+                                <span class="lesson-check-text fw-semibold">Database PDO Links</span>
+                                <span class="lesson-check-desc">Structure database connections using prepared query statements loops.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-custom">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <a href="index.html" class="navbar-brand-custom">
+                    <i class="fas fa-cubes"></i> Code<span>Verse</span>
+                </a>
+                <p class="footer-desc">Master full-stack web development through interactive guides, responsive timelines, real-world templates, and instant learning checkpoints.</p>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-btn" aria-label="Github Link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Linkedin Link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Twitter Link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Youtube Link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h5 class="footer-column-title">Curriculum</h5>
+                <ul class="footer-links-list">
+                    <li><a href="classes.html">Beginner Path</a></li>
+                    <li><a href="classes.html">Intermediate Path</a></li>
+                    <li><a href="classes.html">Advanced Path</a></li>
+                    <li><a href="roadmap.html">Interactive Roadmap</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Resources</h5>
+                <ul class="footer-links-list">
+                    <li><a href="resources.html">Cheat Sheets</a></li>
+                    <li><a href="tutorials.html">Practice Tutorials</a></li>
+                    <li><a href="projects.html">Starter Projects</a></li>
+                    <li><a href="resources.html#faq-section">Student FAQs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Academy</h5>
+                <ul class="footer-links-list">
+                    <li><a href="about.html">About Web Dev</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                    <li><a href="about.html#frontend-dev">Frontend Path</a></li>
+                    <li><a href="about.html#backend-dev">Backend Path</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div>&copy; 2026 CodeVerse Academy. All rights reserved. Created for developers of the future.</div>
+            <div class="d-flex gap-3">
+                <a href="#" class="text-secondary text-decoration-none hover-white">Terms</a>
+                <a href="#" class="text-secondary text-decoration-none hover-white">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Scroll back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            easing: 'ease-out-quad'
+        });
+    </script>
+</body>
+</html>

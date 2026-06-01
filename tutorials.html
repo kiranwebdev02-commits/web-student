@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Tutorials - CodeVerse Academy</title>
+    <meta name="description" content="Tackle hands-on web development tutorials. Step-by-step guides for building responsive navbars, portfolio layouts, calculators, and dashboard interfaces.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2306B6D4'><path d='M24 12l-5.657 5.657-1.414-1.414L21.172 12l-4.243-4.243 1.414-1.414L24 12zM2.828 12l4.243 4.243-1.414 1.414L0 12l5.657-5.657 1.414 1.414L2.828 12zm9.637 7H10.12l3.75-14h2.365l-3.75 14z'/></svg>">
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* CSS visual thumbnails for premium tutorials */
+        .tutorial-thumbnail-box {
+            height: 170px;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.25) 0%, rgba(124, 58, 237, 0.25) 100%);
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 4rem;
+            color: var(--accent);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        .tutorial-card:hover .tutorial-thumbnail-box {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.35) 0%, rgba(124, 58, 237, 0.35) 100%);
+        }
+        .thumbnail-pattern {
+            position: absolute;
+            font-size: 8rem;
+            font-family: 'Fira Code', monospace;
+            opacity: 0.05;
+            top: 10px;
+            right: -20px;
+            pointer-events: none;
+            transform: rotate(-15deg);
+        }
+        .tutorial-card {
+            display: flex;
+            flex-direction: column;
+            border-radius: 16px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            overflow: hidden;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+        .tutorial-card:hover {
+            border-color: var(--border-hover);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-glow), var(--shadow-premium);
+        }
+        .tutorial-body {
+            padding: 1.75rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+        .tutorial-title {
+            font-size: 1.25rem;
+            font-weight: 750;
+            margin-bottom: 0.6rem;
+        }
+        .tutorial-desc {
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+        .tutorial-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .tutorial-tag {
+            font-size: 0.72rem;
+            padding: 0.2rem 0.6rem;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Sticky Glass Navbar -->
+    <nav class="navbar-custom">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand-custom" id="nav-logo">
+                <i class="fas fa-cubes"></i> Code<span>Verse</span>
+            </a>
+            
+            <ul class="nav-menu-custom">
+                <li><a href="index.html" class="nav-link-custom">Home</a></li>
+                <li><a href="classes.html" class="nav-link-custom">Classes</a></li>
+                <li><a href="tutorials.html" class="nav-link-custom">Tutorials</a></li>
+                <li><a href="index.html#technologies-section" class="nav-link-custom">Technologies</a></li>
+                <li><a href="roadmap.html" class="nav-link-custom">Roadmap</a></li>
+                <li><a href="projects.html" class="nav-link-custom">Projects</a></li>
+                <li><a href="resources.html" class="nav-link-custom">Resources</a></li>
+                <li><a href="about.html" class="nav-link-custom">About</a></li>
+                <li><a href="contact.html" class="nav-link-custom">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Search Bar -->
+                <div class="nav-search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="global-search-input" placeholder="Search lessons...">
+                </div>
+
+                <!-- Learning Progress -->
+                <div class="nav-progress-indicator" title="Your overall Academy learning completion percentage">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span id="nav-progress-text">0%</span>
+                </div>
+
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle dark/light theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger-custom" aria-label="Toggle mobile navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Tutorials Base Layout -->
+    <main class="resources-section">
+        <div class="section-title-wrap" data-aos="fade-up">
+            <h1 class="section-title">Step-By-Step <span class="gradient-text">Tutorials</span></h1>
+            <p class="section-subtitle">Tackle our curated hands-on workshops. Each block includes fully structured templates, micro-challenges, and layout resources.</p>
+        </div>
+
+        <!-- Filter tabs & Search controls -->
+        <div class="row mb-5 justify-content-center align-items-center g-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="col-lg-7">
+                <div class="filter-container">
+                    <button class="filter-btn active" data-filter="all">All Labs</button>
+                    <button class="filter-btn" data-filter="basic">Basics</button>
+                    <button class="filter-btn" data-filter="interface">Interface</button>
+                    <button class="filter-btn" data-filter="logic">Logic & Apps</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Grid of Tutorial Cards -->
+        <div class="row g-4">
+            <!-- Lab 1: Portfolio -->
+            <div class="col-md-6 col-lg-4 filterable-item" data-category="basic interface" data-aos="fade-up">
+                <div class="tutorial-card">
+                    <div class="tutorial-thumbnail-box">
+                        <i class="fas fa-user-tie"></i>
+                        <span class="thumbnail-pattern">&lt;/&gt;</span>
+                    </div>
+                    <div class="tutorial-body">
+                        <div class="class-meta mb-2">
+                            <span class="text-secondary"><i class="far fa-clock"></i> 2.5 Hours</span>
+                            <span class="text-success">Beginner</span>
+                        </div>
+                        <h3 class="tutorial-title">Build Portfolio Website</h3>
+                        <p class="tutorial-desc">Learn how to code a personal brand page from scratch. Includes semantic profiling tags, interactive image galleries, and contact anchors.</p>
+                        <div class="tutorial-tags">
+                            <span class="tutorial-tag">HTML5</span>
+                            <span class="tutorial-tag">CSS3</span>
+                            <span class="tutorial-tag">Flexbox</span>
+                        </div>
+                        <a href="html.html" class="btn-neon mt-auto"><i class="fas fa-book-open"></i> Start Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lab 2: Navbar -->
+            <div class="col-md-6 col-lg-4 filterable-item" data-category="interface" data-aos="fade-up" data-aos-delay="100">
+                <div class="tutorial-card">
+                    <div class="tutorial-thumbnail-box">
+                        <i class="fas fa-bars"></i>
+                        <span class="thumbnail-pattern">CSS</span>
+                    </div>
+                    <div class="tutorial-body">
+                        <div class="class-meta mb-2">
+                            <span class="text-secondary"><i class="far fa-clock"></i> 1.5 Hours</span>
+                            <span class="text-success">Beginner</span>
+                        </div>
+                        <h3 class="tutorial-title">Responsive Navigation Bar</h3>
+                        <p class="tutorial-desc">Master CSS absolute sizing and viewport transformations. Code a sticky header navbar with hamburger switches and smooth menu links.</p>
+                        <div class="tutorial-tags">
+                            <span class="tutorial-tag">HTML5</span>
+                            <span class="tutorial-tag">CSS3</span>
+                            <span class="tutorial-tag">Media-queries</span>
+                        </div>
+                        <a href="css.html" class="btn-neon mt-auto"><i class="fas fa-book-open"></i> Start Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lab 3: Calculator -->
+            <div class="col-md-6 col-lg-4 filterable-item" data-category="logic" data-aos="fade-up" data-aos-delay="200">
+                <div class="tutorial-card">
+                    <div class="tutorial-thumbnail-box">
+                        <i class="fas fa-calculator"></i>
+                        <span class="thumbnail-pattern">JS</span>
+                    </div>
+                    <div class="tutorial-body">
+                        <div class="class-meta mb-2">
+                            <span class="text-secondary"><i class="far fa-clock"></i> 3 Hours</span>
+                            <span class="text-warning">Intermediate</span>
+                        </div>
+                        <h3 class="tutorial-title">JavaScript Calculator</h3>
+                        <p class="tutorial-desc">Build a operational arithmetic utility. Learn layout styling grids, active input handlers, string mathematical parsing, and memory triggers.</p>
+                        <div class="tutorial-tags">
+                            <span class="tutorial-tag">HTML5</span>
+                            <span class="tutorial-tag">CSS Grid</span>
+                            <span class="tutorial-tag">JS-logic</span>
+                        </div>
+                        <a href="javascript.html" class="btn-neon mt-auto"><i class="fas fa-book-open"></i> Start Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lab 4: Login Form -->
+            <div class="col-md-6 col-lg-4 filterable-item" data-category="interface logic" data-aos="fade-up">
+                <div class="tutorial-card">
+                    <div class="tutorial-thumbnail-box">
+                        <i class="fas fa-sign-in-alt"></i>
+                        <span class="thumbnail-pattern">UI</span>
+                    </div>
+                    <div class="tutorial-body">
+                        <div class="class-meta mb-2">
+                            <span class="text-secondary"><i class="far fa-clock"></i> 2 Hours</span>
+                            <span class="text-success">Beginner</span>
+                        </div>
+                        <h3 class="tutorial-title">Login Form UI Design</h3>
+                        <p class="tutorial-desc">Design a sleek, modern glassmorphic credentials validator portal. Master input variables validation and custom neon outline focus overlays.</p>
+                        <div class="tutorial-tags">
+                            <span class="tutorial-tag">Glassmorphism</span>
+                            <span class="tutorial-tag">Forms</span>
+                            <span class="tutorial-tag">JS-validation</span>
+                        </div>
+                        <a href="css.html" class="btn-neon mt-auto"><i class="fas fa-book-open"></i> Start Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lab 5: Dashboard -->
+            <div class="col-md-6 col-lg-4 filterable-item" data-category="interface logic" data-aos="fade-up" data-aos-delay="100">
+                <div class="tutorial-card">
+                    <div class="tutorial-thumbnail-box">
+                        <i class="fas fa-chart-line"></i>
+                        <span class="thumbnail-pattern">API</span>
+                    </div>
+                    <div class="tutorial-body">
+                        <div class="class-meta mb-2">
+                            <span class="text-secondary"><i class="far fa-clock"></i> 5 Hours</span>
+                            <span class="text-danger">Advanced</span>
+                        </div>
+                        <h3 class="tutorial-title">Interactive Dashboard UI</h3>
+                        <p class="tutorial-desc">Structure a professional student administrative board portal. Display visual cards, database details, list filters, and active charts.</p>
+                        <div class="tutorial-tags">
+                            <span class="tutorial-tag">React</span>
+                            <span class="tutorial-tag">CSS Flex</span>
+                            <span class="tutorial-tag">ApexCharts</span>
+                        </div>
+                        <a href="react.html" class="btn-neon mt-auto"><i class="fas fa-book-open"></i> Start Tutorial</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lab 6: E-commerce -->
+            <div class="col-md-6 col-lg-4 filterable-item" data-category="interface logic" data-aos="fade-up" data-aos-delay="200">
+                <div class="tutorial-card">
+                    <div class="tutorial-thumbnail-box">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="thumbnail-pattern">DB</span>
+                    </div>
+                    <div class="tutorial-body">
+                        <div class="class-meta mb-2">
+                            <span class="text-secondary"><i class="far fa-clock"></i> 6 Hours</span>
+                            <span class="text-danger">Advanced</span>
+                        </div>
+                        <h3 class="tutorial-title">E-commerce Layout Setup</h3>
+                        <p class="tutorial-desc">Structure product search results pages, shopping bag carts storage logic, and dynamic payment checkout validation systems using PHP loops.</p>
+                        <div class="tutorial-tags">
+                            <span class="tutorial-tag">PHP</span>
+                            <span class="tutorial-tag">MySQL</span>
+                            <span class="tutorial-tag">AJAX</span>
+                        </div>
+                        <a href="php.html" class="btn-neon mt-auto"><i class="fas fa-book-open"></i> Start Tutorial</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-custom">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <a href="index.html" class="navbar-brand-custom">
+                    <i class="fas fa-cubes"></i> Code<span>Verse</span>
+                </a>
+                <p class="footer-desc">Master full-stack web development through interactive guides, responsive timelines, real-world templates, and instant learning checkpoints.</p>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-btn" aria-label="Github Link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Linkedin Link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Twitter Link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Youtube Link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h5 class="footer-column-title">Curriculum</h5>
+                <ul class="footer-links-list">
+                    <li><a href="classes.html">Beginner Path</a></li>
+                    <li><a href="classes.html">Intermediate Path</a></li>
+                    <li><a href="classes.html">Advanced Path</a></li>
+                    <li><a href="roadmap.html">Interactive Roadmap</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Resources</h5>
+                <ul class="footer-links-list">
+                    <li><a href="resources.html">Cheat Sheets</a></li>
+                    <li><a href="tutorials.html">Practice Tutorials</a></li>
+                    <li><a href="projects.html">Starter Projects</a></li>
+                    <li><a href="resources.html#faq-section">Student FAQs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Academy</h5>
+                <ul class="footer-links-list">
+                    <li><a href="about.html">About Web Dev</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                    <li><a href="about.html#frontend-dev">Frontend Path</a></li>
+                    <li><a href="about.html#backend-dev">Backend Path</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div>&copy; 2026 CodeVerse Academy. All rights reserved. Created for developers of the future.</div>
+            <div class="d-flex gap-3">
+                <a href="#" class="text-secondary text-decoration-none hover-white">Terms</a>
+                <a href="#" class="text-secondary text-decoration-none hover-white">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Scroll back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            easing: 'ease-out-quad'
+        });
+    </script>
+</body>
+</html>

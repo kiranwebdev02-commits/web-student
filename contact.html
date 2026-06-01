@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Academy Support - CodeVerse Academy</title>
+    <meta name="description" content="Reach out to CodeVerse Academy developers, submit student feedback forms, connect on social networks, and browse our support FAQs.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2306B6D4'><path d='M24 12l-5.657 5.657-1.414-1.414L21.172 12l-4.243-4.243 1.414-1.414L24 12zM2.828 12l4.243 4.243-1.414 1.414L0 12l5.657-5.657 1.414 1.414L2.828 12zm9.637 7H10.12l3.75-14h2.365l-3.75 14z'/></svg>">
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Sticky Glass Navbar -->
+    <nav class="navbar-custom">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand-custom" id="nav-logo">
+                <i class="fas fa-cubes"></i> Code<span>Verse</span>
+            </a>
+            
+            <ul class="nav-menu-custom">
+                <li><a href="index.html" class="nav-link-custom">Home</a></li>
+                <!-- <li><a href="classes.html" class="nav-link-custom">Classes</a></li>
+                <li><a href="tutorials.html" class="nav-link-custom">Tutorials</a></li> -->
+                <li><a href="index.html#technologies-section" class="nav-link-custom">Technologies</a></li>
+                <li><a href="roadmap.html" class="nav-link-custom">Roadmap</a></li>
+                <li><a href="projects.html" class="nav-link-custom">Projects</a></li>
+                <li><a href="resources.html" class="nav-link-custom">Resources</a></li>
+                <li><a href="about.html" class="nav-link-custom">About</a></li>
+                <li><a href="contact.html" class="nav-link-custom">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Search Bar -->
+                <div class="nav-search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="global-search-input" placeholder="Search lessons...">
+                </div>
+
+                <!-- Learning Progress -->
+                <div class="nav-progress-indicator" title="Your overall Academy learning completion percentage">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span id="nav-progress-text">0%</span>
+                </div>
+
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle dark/light theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger-custom" aria-label="Toggle mobile navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Base Layout -->
+    <main class="contact-section">
+        <div class="section-title-wrap" data-aos="fade-up">
+            <h1 class="section-title">Get In <span class="gradient-text">Touch</span></h1>
+            <p class="section-subtitle">Have queries regarding curriculum pathways, lesson checkboxes, or learning trackers? Contact support or browse our help guide.</p>
+        </div>
+
+        <div class="row g-5 align-items-stretch mb-5">
+            <!-- Contact details column -->
+            <div class="col-lg-5" data-aos="fade-right">
+                <div class="cheat-sheet-card glass-panel d-flex flex-column h-100 justify-content-between">
+                    <div>
+                        <div class="cheat-sheet-header">
+                            <i class="fas fa-address-card text-accent"></i> Reach Details
+                        </div>
+                        <p class="text-secondary small">Submit your message using our validated form, or reach out directly to the CodeVerse team on social dashboards.</p>
+                        
+                        <div class="d-flex flex-column gap-4 mt-4">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="concept-icon m-0" style="width:45px; height:45px; font-size:1.1rem;"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <div class="fw-bold small text-white">Email Address</div>
+                                    <a href="mailto:support@codeverse.edu" class="text-secondary text-decoration-none small hover-accent">support@codeverse.edu</a>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="concept-icon m-0" style="width:45px; height:45px; font-size:1.1rem;"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <div class="fw-bold small text-white">Academy HQ</div>
+                                    <div class="text-secondary small">Virtual Cloud Grid 101, Web 3.0</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-5">
+                        <div class="fw-bold small text-white mb-3">Connect on Social Networks</div>
+                        <div class="footer-social-icons">
+                            <a href="#" class="footer-social-btn"><i class="fab fa-github"></i></a>
+                            <a href="#" class="footer-social-btn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="footer-social-btn"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="footer-social-btn"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form column -->
+            <div class="col-lg-7" data-aos="fade-left" data-aos-delay="100">
+                <div class="cheat-sheet-card glass-panel h-100">
+                    <div class="cheat-sheet-header">
+                        <i class="fas fa-paper-plane text-accent"></i> Send a Message
+                    </div>
+                    
+                    <form id="contact-form" class="mt-3">
+                        <div class="row">
+                            <div class="col-md-6 form-group-custom">
+                                <label for="form-name" class="form-label-custom">Your Name</label>
+                                <input type="text" id="form-name" class="form-control-custom" placeholder="e.g. John Doe" required>
+                            </div>
+                            <div class="col-md-6 form-group-custom">
+                                <label for="form-email" class="form-label-custom">Email Address</label>
+                                <input type="email" id="form-email" class="form-control-custom" placeholder="e.g. john@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group-custom">
+                            <label for="form-subject" class="form-label-custom">Subject</label>
+                            <input type="text" id="form-subject" class="form-control-custom" placeholder="e.g. Inquiring about React path" required>
+                        </div>
+
+                        <div class="form-group-custom">
+                            <label for="form-message" class="form-label-custom">Message Content</label>
+                            <textarea id="form-message" class="form-control-custom" rows="4" placeholder="Type your support queries here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-neon w-100 justify-content-center mt-2"><i class="fas fa-paper-plane"></i> Send Support Ticket</button>
+                    </form>
+                    
+                    <!-- Submission alert overlay (hidden initially) -->
+                    <div id="form-success-box" class="alert alert-success d-none mt-4 text-center glass-panel" style="border-color: #10B981; background: rgba(16, 185, 129, 0.1);">
+                        <i class="fas fa-check-circle text-success fs-3 mb-2 d-block"></i>
+                        <h4 class="h6 text-white fw-bold">Ticket Submitted Successfully!</h4>
+                        <p class="text-secondary small mb-0">Our support bots have logged your message. We'll reply shortly!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ section right inside contact.html -->
+        <section class="mt-5 pt-4" data-aos="fade-up">
+            <div class="section-title-wrap">
+                <h2 class="section-title">Support <span class="gradient-text">FAQs</span></h2>
+                <p class="section-subtitle">Quick responses to typical administrative questions.</p>
+            </div>
+
+            <div class="faq-accordion">
+                <!-- FAQ 1 -->
+                <div class="faq-item glass-panel">
+                    <div class="faq-header">
+                        How long does support response take?
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-body">
+                        We usually respond to support tickets within 24 to 48 business hours. Ensure your logged email is correct to receive reply messages.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item glass-panel">
+                    <div class="faq-header">
+                        Can I suggest a new technology course?
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-body">
+                        Absolutely! We love curriculum updates. Submit your suggestions (e.g. Next.js, Django, databases) using our contact form, choosing the "Course Request" theme.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-custom">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <a href="index.html" class="navbar-brand-custom">
+                    <i class="fas fa-cubes"></i> Code<span>Verse</span>
+                </a>
+                <p class="footer-desc">Master full-stack web development through interactive guides, responsive timelines, real-world templates, and instant learning checkpoints.</p>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-btn" aria-label="Github Link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Linkedin Link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Twitter Link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Youtube Link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h5 class="footer-column-title">Curriculum</h5>
+                <ul class="footer-links-list">
+                    <li><a href="classes.html">Beginner Path</a></li>
+                    <li><a href="classes.html">Intermediate Path</a></li>
+                    <li><a href="classes.html">Advanced Path</a></li>
+                    <li><a href="roadmap.html">Interactive Roadmap</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Resources</h5>
+                <ul class="footer-links-list">
+                    <li><a href="resources.html">Cheat Sheets</a></li>
+                    <li><a href="tutorials.html">Practice Tutorials</a></li>
+                    <li><a href="projects.html">Starter Projects</a></li>
+                    <li><a href="resources.html#faq-section">Student FAQs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Academy</h5>
+                <ul class="footer-links-list">
+                    <li><a href="about.html">About Web Dev</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                    <li><a href="about.html#frontend-dev">Frontend Path</a></li>
+                    <li><a href="about.html#backend-dev">Backend Path</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div>&copy; 2026 CodeVerse Academy. All rights reserved. Created for developers of the future.</div>
+            <div class="d-flex gap-3">
+                <a href="#" class="text-secondary text-decoration-none hover-white">Terms</a>
+                <a href="#" class="text-secondary text-decoration-none hover-white">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Scroll back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            easing: 'ease-out-quad'
+        });
+
+        // Specific form validation handles in contact page
+        const contactForm = document.getElementById("contact-form");
+        const successBox = document.getElementById("form-success-box");
+        if (contactForm) {
+            contactForm.addEventListener("submit", (e) => {
+                e.preventDefault();
+                contactForm.classList.add("d-none");
+                successBox.classList.remove("d-none");
+                contactForm.reset();
+            });
+        }
+    </script>
+</body>
+</html>

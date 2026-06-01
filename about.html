@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Web Development - CodeVerse Academy</title>
+    <meta name="description" content="What is Web Development? Master the difference between Frontend, Backend, Database Management, and Full Stack Engineering layouts.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2306B6D4'><path d='M24 12l-5.657 5.657-1.414-1.414L21.172 12l-4.243-4.243 1.414-1.414L24 12zM2.828 12l4.243 4.243-1.414 1.414L0 12l5.657-5.657 1.414 1.414L2.828 12zm9.637 7H10.12l3.75-14h2.365l-3.75 14z'/></svg>">
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .concept-card {
+            border-radius: 16px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            padding: 2.5rem;
+            margin-bottom: 3rem;
+            transition: all 0.3s ease;
+        }
+        .concept-card:hover {
+            border-color: var(--border-hover);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-glow), var(--shadow-premium);
+        }
+        .concept-header {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+        .concept-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            background: rgba(6, 182, 212, 0.1);
+            border: 1px solid rgba(6, 182, 212, 0.2);
+            color: var(--accent);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2rem;
+        }
+        .concept-title {
+            font-size: 1.75rem;
+            font-weight: 800;
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Sticky Glass Navbar -->
+    <nav class="navbar-custom">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand-custom" id="nav-logo">
+                <i class="fas fa-cubes"></i> Code<span>Verse</span>
+            </a>
+            
+            <ul class="nav-menu-custom">
+                <li><a href="index.html" class="nav-link-custom">Home</a></li>
+                <!-- <li><a href="classes.html" class="nav-link-custom">Classes</a></li>
+                <li><a href="tutorials.html" class="nav-link-custom">Tutorials</a></li> -->
+                <li><a href="index.html#technologies-section" class="nav-link-custom">Technologies</a></li>
+                <li><a href="roadmap.html" class="nav-link-custom">Roadmap</a></li>
+                <li><a href="projects.html" class="nav-link-custom">Projects</a></li>
+                <li><a href="resources.html" class="nav-link-custom">Resources</a></li>
+                <li><a href="about.html" class="nav-link-custom">About</a></li>
+                <li><a href="contact.html" class="nav-link-custom">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Search Bar -->
+                <div class="nav-search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="global-search-input" placeholder="Search lessons...">
+                </div>
+
+                <!-- Learning Progress -->
+                <div class="nav-progress-indicator" title="Your overall Academy learning completion percentage">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span id="nav-progress-text">0%</span>
+                </div>
+
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle dark/light theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger-custom" aria-label="Toggle mobile navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Base Layout -->
+    <main class="resources-section">
+        <div class="section-title-wrap" data-aos="fade-up">
+            <h1 class="section-title">What is <span class="gradient-text">Web Development?</span></h1>
+            <p class="section-subtitle">A professional educational survey detailing internet architectures, client presentation models, back-end servers, and full stack orchestrations.</p>
+        </div>
+
+        <!-- Concept 1: Overall Web Dev -->
+        <div class="concept-card glass-panel" data-aos="fade-up">
+            <div class="concept-header">
+                <div class="concept-icon"><i class="fas fa-code"></i></div>
+                <h2 class="concept-title">The Foundation of the Modern Web</h2>
+            </div>
+            <p>Web Development is the professional practice of constructing and maintaining websites and software applications that run in web browsers. It coordinates multiple technology layers to deliver robust, accessible, and high-performance interactive tools to millions of devices across the globe.</p>
+            <p class="mb-0">Whether checking a simple portfolio card, fetching instant weather conditions, or submitting secure payment checkouts, every internet action relies on a seamless cycle connecting web presentation layers, routing services, and database queries.</p>
+        </div>
+
+        <!-- Concept 2: Frontend -->
+        <div class="concept-card glass-panel" id="frontend-dev" data-aos="fade-up">
+            <div class="concept-header">
+                <div class="concept-icon" style="background: rgba(37, 99, 235, 0.1); border-color: rgba(37, 99, 235, 0.2); color:#2563EB;"><i class="fas fa-laptop-code"></i></div>
+                <h2 class="concept-title">Frontend Development</h2>
+            </div>
+            <p>Frontend Development represents the user-facing presentation layer. Developers implement visual design files into clean, fully accessible browser frameworks that users interact with directly. It demands a keen sense of design aesthetics, viewport responsiveness, structural indexing, and smooth animations.</p>
+            <div class="row g-4 mt-1">
+                <div class="col-md-4">
+                    <h3 class="h6 text-white"><i class="fab fa-html5 text-accent me-2"></i> Structure (HTML)</h3>
+                    <p class="small text-secondary">Defines the semantic skeleton of document grids, headers, forms, list containers, and anchor buttons.</p>
+                </div>
+                <div class="col-md-4">
+                    <h3 class="h6 text-white"><i class="fab fa-css3-alt text-accent me-2"></i> Presentation (CSS)</h3>
+                    <p class="small text-secondary">Beautifies HTML grids using custom colors, flexbox layouts, hover scaling, glassmorphic blur, and media boundaries.</p>
+                </div>
+                <div class="col-md-4">
+                    <h3 class="h6 text-white"><i class="fab fa-js-square text-accent me-2"></i> Dynamics (JS)</h3>
+                    <p class="small text-secondary">Drives real-time events. Coordinates API fetches, theme changes, form inputs validation, and local storage values.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Concept 3: Backend -->
+        <div class="concept-card glass-panel" id="backend-dev" data-aos="fade-up">
+            <div class="concept-header">
+                <div class="concept-icon" style="background: rgba(124, 58, 237, 0.1); border-color: rgba(124, 58, 237, 0.2); color:#7C3AED;"><i class="fas fa-server"></i></div>
+                <h2 class="concept-title">Backend Development</h2>
+            </div>
+            <p>Backend Development handles the hidden servers, computation, and security rules. It acts as the backbone of pages, routing API endpoints, verifying headers, writing secure logic controls, encrypting login tokens, and pulling relevant tables from relational and non-relational database directories.</p>
+            <p class="mb-0">Typical technologies include server parsing scripts (like PHP and Python) and javascript environments (like Node.js Express routes) that run asynchronously on virtual machines to process client requests securely.</p>
+        </div>
+
+        <!-- Concept 4: Databases -->
+        <div class="concept-card glass-panel" id="database-dev" data-aos="fade-up">
+            <div class="concept-header">
+                <div class="concept-icon" style="background: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.2); color:#10B981;"><i class="fas fa-hdd"></i></div>
+                <h2 class="concept-title">Database Management</h2>
+            </div>
+            <p>Databases are specialized tables grids storing critical, persistent information such as username profiles, security logs, catalog entries, and checklist updates. Relational database schemes use SQL (Structured Query Language) models (like MySQL) to connect items logically across rows and columns using unique index mappings.</p>
+            <p class="mb-0">Reliable database design prevents query lags, establishes secure index scopes, and structures foreign relation dependencies to guarantee absolute record integrity.</p>
+        </div>
+
+        <!-- Concept 5: Fullstack -->
+        <div class="concept-card glass-panel" id="fullstack-dev" data-aos="fade-up">
+            <div class="concept-header">
+                <div class="concept-icon" style="background: rgba(245, 158, 11, 0.1); border-color: rgba(245, 158, 11, 0.2); color:#F59E0B;"><i class="fas fa-layer-group"></i></div>
+                <h2 class="concept-title">Full Stack Development</h2>
+            </div>
+            <p>Full Stack Engineering bridges both frontend and backend worlds. A full-stack engineer possesses comprehensive knowledge of visual grid rendering frameworks, dynamic client script calls, server logic routines, secure session allocations, and relational query structures.</p>
+            <p class="mb-0">Full-stack developers orchestrate complete application lifecycles—constructing visual component architectures using frameworks like React, which securely consume custom RESTful endpoints deployed on Express/Node servers, storing records within cloud-hosted MySQL servers.</p>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-custom">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <a href="index.html" class="navbar-brand-custom">
+                    <i class="fas fa-cubes"></i> Code<span>Verse</span>
+                </a>
+                <p class="footer-desc">Master full-stack web development through interactive guides, responsive timelines, real-world templates, and instant learning checkpoints.</p>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-btn" aria-label="Github Link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Linkedin Link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Twitter Link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Youtube Link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h5 class="footer-column-title">Curriculum</h5>
+                <ul class="footer-links-list">
+                    <li><a href="classes.html">Beginner Path</a></li>
+                    <li><a href="classes.html">Intermediate Path</a></li>
+                    <li><a href="classes.html">Advanced Path</a></li>
+                    <li><a href="roadmap.html">Interactive Roadmap</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Resources</h5>
+                <ul class="footer-links-list">
+                    <li><a href="resources.html">Cheat Sheets</a></li>
+                    <li><a href="tutorials.html">Practice Tutorials</a></li>
+                    <li><a href="projects.html">Starter Projects</a></li>
+                    <li><a href="resources.html#faq-section">Student FAQs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Academy</h5>
+                <ul class="footer-links-list">
+                    <li><a href="about.html">About Web Dev</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                    <li><a href="about.html#frontend-dev">Frontend Path</a></li>
+                    <li><a href="about.html#backend-dev">Backend Path</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div>&copy; 2026 CodeVerse Academy. All rights reserved. Created for developers of the future.</div>
+            <div class="d-flex gap-3">
+                <a href="#" class="text-secondary text-decoration-none hover-white">Terms</a>
+                <a href="#" class="text-secondary text-decoration-none hover-white">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Scroll back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            easing: 'ease-out-quad'
+        });
+    </script>
+</body>
+</html>

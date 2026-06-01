@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Application Mastery Guide - CodeVerse Academy</title>
+    <meta name="description" content="Master React component architectures. Learn hooks states, JSX rendering, property flows, and checklist checks.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2306B6D4'><path d='M24 12l-5.657 5.657-1.414-1.414L21.172 12l-4.243-4.243 1.414-1.414L24 12zM2.828 12l4.243 4.243-1.414 1.414L0 12l5.657-5.657 1.414 1.414L2.828 12zm9.637 7H10.12l3.75-14h2.365l-3.75 14z'/></svg>">
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Sticky Glass Navbar -->
+    <nav class="navbar-custom">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand-custom" id="nav-logo">
+                <i class="fas fa-cubes"></i> Code<span>Verse</span>
+            </a>
+            
+            <ul class="nav-menu-custom">
+                <li><a href="index.html" class="nav-link-custom">Home</a></li>
+                <!-- <li><a href="classes.html" class="nav-link-custom">Classes</a></li>
+                <li><a href="tutorials.html" class="nav-link-custom">Tutorials</a></li> -->
+                <li><a href="index.html#technologies-section" class="nav-link-custom">Technologies</a></li>
+                <li><a href="roadmap.html" class="nav-link-custom">Roadmap</a></li>
+                <li><a href="projects.html" class="nav-link-custom">Projects</a></li>
+                <li><a href="resources.html" class="nav-link-custom">Resources</a></li>
+                <li><a href="about.html" class="nav-link-custom">About</a></li>
+                <li><a href="contact.html" class="nav-link-custom">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Search Bar -->
+                <div class="nav-search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="global-search-input" placeholder="Search lessons...">
+                </div>
+
+                <!-- Learning Progress -->
+                <div class="nav-progress-indicator" title="Your overall Academy learning completion percentage">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span id="nav-progress-text">0%</span>
+                </div>
+
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle dark/light theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger-custom" aria-label="Toggle mobile navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header Hero -->
+    <header class="tech-details-hero d-flex align-items-center">
+        <div class="container text-center text-lg-start" data-aos="fade-up">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center justify-content-lg-start" style="background:transparent; padding:0;">
+                            <li class="breadcrumb-item"><a href="index.html" class="text-secondary text-decoration-none hover-white">Home</a></li>
+                            <li class="breadcrumb-item active text-white" aria-current="page">React Mastery</li>
+                        </ol>
+                    </nav>
+                    <h1 class="display-3 fw-bold text-white mb-3">Master React</h1>
+                    <p class="lead text-secondary mb-0">Learn how to declare JSX components layout, use state and effect hooks, manage custom properties, and structure dynamic rendering modules.</p>
+                </div>
+                <div class="col-lg-4 d-flex justify-content-center mt-5 mt-lg-0">
+                    <div class="tech-details-logo" style="color: #61DAFB;"><i class="fab fa-react"></i></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content layout -->
+    <main class="tech-details-container container">
+        <div class="row g-5">
+            <!-- Left pane: Core Article -->
+            <div class="col-lg-8" data-aos="fade-up">
+                <!-- Section 1: Intro -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">What is React?</h2>
+                    <p>React is a premium, open-source **JavaScript library** designed for building modern, high-performance user interfaces. Developed by Meta, React operates on a component-driven structure and utilizes a **Virtual DOM** to execute visual updates instantly. Rather than reloading document layouts completely, React renders specific updated components in response to active state modifications.</p>
+                    
+                    <h3 class="h5 text-white mt-4">History of React</h3>
+                    <p>React was originally designed by Jordan Walke, a software engineer at Facebook, who released an early prototype called FaxJS. It was first deployed on Facebook's newsfeed loop in 2011 and open-sourced to the public at JSConf US in 2013. Over a decade, the architecture shifted from class structures to modular **Functional Components** driven by Hooks, establishing standard rendering libraries globally.</p>
+                </section>
+
+                <hr class="border-secondary my-5">
+
+                <!-- Section 2: Core Features -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">Why React is Important</h2>
+                    <p>React is the absolute standard for modern single-page applications (SPAs). It allows developers to break down complex UI dashboards into clean, isolated, reusable code blocks (components) that maintain their own logic states. Mastering React is critical to work with modern stacks and create scalable developer applications.</p>
+                    
+                    <h3 class="h5 text-white mt-4">Main Features of React</h3>
+                    <ul class="text-secondary ps-4">
+                        <li class="mb-2"><strong class="text-white">JSX (JavaScript XML):</strong> Write structural HTML elements directly inside JavaScript code scripts naturally.</li>
+                        <li class="mb-2"><strong class="text-white">State Hooks (useState):</strong> Declare reactive variable states that trigger automatic visual re-rendering on adjustments.</li>
+                        <li class="mb-2"><strong class="text-white">Unidirectional Data Flow:</strong> Distribute variables down the component tree smoothly using standard props selectors.</li>
+                    </ul>
+                </section>
+
+                <hr class="border-secondary my-5">
+
+                <!-- Section 3: Syntax Sandbox -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">Syntax Sandbox & Examples</h2>
+                    <p>Review the standard state hook and event handler component structure below.</p>
+
+                    <!-- Code block mockup -->
+                    <div class="code-sandbox-mockup">
+                        <div class="sandbox-header">
+                            <div class="sandbox-dots">
+                                <span class="sandbox-dot red"></span>
+                                <span class="sandbox-dot yellow"></span>
+                                <span class="sandbox-dot green"></span>
+                            </div>
+                            <span class="sandbox-filename"><i class="fab fa-react text-primary"></i> Counter.jsx</span>
+                            <button class="sandbox-copy-btn"><i class="far fa-copy"></i> Copy Code</button>
+                        </div>
+                        <pre><code><span class="code-comment">// CodeVerse Academy - Stateful Counter Component</span>
+<span class="code-keyword">import</span> React, { useState } <span class="code-keyword">from</span> <span class="code-string">'react'</span>;
+
+<span class="code-keyword">export default function</span> <span class="code-function">Counter</span>() {
+    <span class="code-keyword">const</span> [<span class="code-attr">count</span>, <span class="code-function">setCount</span>] = <span class="code-function">useState</span>(<span class="code-number">0</span>);
+
+    <span class="code-keyword">return</span> (
+        <span class="code-tag">&lt;div</span> <span class="code-attr">className</span>=<span class="code-string">"p-4 text-center glass-panel"</span><span class="code-tag">&gt;</span>
+            <span class="code-tag">&lt;h2&gt;</span>Active Count: {<span class="code-attr">count</span>}<span class="code-tag">&lt;/h2&gt;</span>
+            <span class="code-tag">&lt;button</span> 
+                <span class="code-attr">onClick</span>={() => <span class="code-function">setCount</span>(<span class="code-attr">count</span> + <span class="code-number">1</span>)}
+                <span class="code-attr">className</span>=<span class="code-string">"btn btn-neon"</span>
+            <span class="code-tag">&gt;</span>
+                Increment Score
+            <span class="code-tag">&lt;/button&gt;</span>
+        <span class="code-tag">&lt;/div&gt;</span>
+    );
+}</code></pre>
+                    </div>
+                </section>
+
+                <hr class="border-secondary my-5">
+
+                <!-- Section 4: Real-world usages & tips -->
+                <section class="mb-5">
+                    <h2 class="h3 text-white fw-bold mb-4">Real World Usage</h2>
+                    <p>Virtually all modern cloud interfaces (including Facebook, Instagram, Netflix, Reddit, and Yahoo Mail) utilize React components to render highly interactive dynamic pages. It manages massive real-time changes instantly.</p>
+
+                    <h3 class="h5 text-white mt-4">Mastery Tips</h3>
+                    <ul class="text-secondary ps-4">
+                        <li class="mb-2">Never modify state variables directly; always use the generated setter function to guarantee standard component re-rendering.</li>
+                        <li class="mb-2">Assign unique, stable values to the <code>key</code> property when iterating arrays to optimize Virtual DOM calculations.</li>
+                        <li class="mb-2">Keep your components focused, clean, and modular; extract long sub-sections into isolated files to simplify debugging.</li>
+                    </ul>
+                </section>
+
+                <!-- Page routing navigation -->
+                <div class="d-flex justify-content-between align-items-center mt-5 pt-4 border-top border-secondary">
+                    <a href="python.html" class="btn-outline-neon"><i class="fas fa-arrow-left"></i> Previous: Python</a>
+                    <a href="node.html" class="btn-neon">Next Tech: Node.js <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Right pane: Quick facts & checklist tracker widget -->
+            <div class="col-lg-4">
+                <div class="sticky-top" style="top: 100px; z-index: 10;">
+                    <!-- Quick facts card -->
+                    <div class="quick-facts-card glass-panel mb-4" data-aos="fade-left">
+                        <h3 class="quick-facts-title">React Quick Facts</h3>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Creator:</span>
+                            <span class="quick-fact-val">Jordan Walke</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Released:</span>
+                            <span class="quick-fact-val">2013</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Primary Role:</span>
+                            <span class="quick-fact-val">UI Library</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Version:</span>
+                            <span class="quick-fact-val">React 18.2</span>
+                        </div>
+                        <div class="quick-fact-item">
+                            <span class="quick-fact-label">Difficulty:</span>
+                            <span class="quick-fact-val"><span class="difficulty-badge diff-hard">Hard</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Stateful checkmark lesson widget -->
+                    <div class="lesson-checklist-box glass-panel m-0" data-aos="fade-left" data-aos-delay="100">
+                        <h3 class="quick-facts-title mb-3"><i class="fas fa-tasks text-accent"></i> Master Checklists</h3>
+                        <p class="text-secondary small mb-3">Tackle these lesson topics. Ticking them updates your global progress indicator instantly!</p>
+                        
+                        <div class="lesson-check-item">
+                            <input type="checkbox" class="lesson-check-input">
+                            <div class="ms-1">
+                                <span class="lesson-check-text fw-semibold">JSX Layout Components</span>
+                                <span class="lesson-check-desc">Master components writing, dynamic properties loops, and class overrides.</span>
+                            </div>
+                        </div>
+
+                        <div class="lesson-check-item">
+                            <input type="checkbox" class="lesson-check-input">
+                            <div class="ms-1">
+                                <span class="lesson-check-text fw-semibold">State & Effect Hooks</span>
+                                <span class="lesson-check-desc">Use useState and useEffect to handle variable scores and network fetches.</span>
+                            </div>
+                        </div>
+
+                        <div class="lesson-check-item">
+                            <input type="checkbox" class="lesson-check-input">
+                            <div class="ms-1">
+                                <span class="lesson-check-text fw-semibold">Dynamic List Renderings</span>
+                                <span class="lesson-check-desc">Iterate arrays data using standard maps operators and unique key labels.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-custom">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <a href="index.html" class="navbar-brand-custom">
+                    <i class="fas fa-cubes"></i> Code<span>Verse</span>
+                </a>
+                <p class="footer-desc">Master full-stack web development through interactive guides, responsive timelines, real-world templates, and instant learning checkpoints.</p>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-btn" aria-label="Github Link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Linkedin Link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Twitter Link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-btn" aria-label="Youtube Link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h5 class="footer-column-title">Curriculum</h5>
+                <ul class="footer-links-list">
+                    <li><a href="classes.html">Beginner Path</a></li>
+                    <li><a href="classes.html">Intermediate Path</a></li>
+                    <li><a href="classes.html">Advanced Path</a></li>
+                    <li><a href="roadmap.html">Interactive Roadmap</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Resources</h5>
+                <ul class="footer-links-list">
+                    <li><a href="resources.html">Cheat Sheets</a></li>
+                    <li><a href="tutorials.html">Practice Tutorials</a></li>
+                    <li><a href="projects.html">Starter Projects</a></li>
+                    <li><a href="resources.html#faq-section">Student FAQs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="footer-column-title">Academy</h5>
+                <ul class="footer-links-list">
+                    <li><a href="about.html">About Web Dev</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                    <li><a href="about.html#frontend-dev">Frontend Path</a></li>
+                    <li><a href="about.html#backend-dev">Backend Path</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div>&copy; 2026 CodeVerse Academy. All rights reserved. Created for developers of the future.</div>
+            <div class="d-flex gap-3">
+                <a href="#" class="text-secondary text-decoration-none hover-white">Terms</a>
+                <a href="#" class="text-secondary text-decoration-none hover-white">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Scroll back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            easing: 'ease-out-quad'
+        });
+    </script>
+</body>
+</html>
